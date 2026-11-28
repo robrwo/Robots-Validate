@@ -30,6 +30,7 @@ Changes for version v0.4.18 (2026-11-27)
         - AcademicBotRTU (updated network)
         - CDMSiteBot
         - ChatGPT-User (updated network)
+        - DomainMetaDataBot
         - ethicrawl (updated network)
         - FreeConnector (updated network)
         - GeneralRetrievalBot (updated network)

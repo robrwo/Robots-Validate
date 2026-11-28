@@ -7,6 +7,7 @@ Revision history for {{ $dist->name }}:
     - AcademicBotRTU (updated network)
     - CDMSiteBot
     - ChatGPT-User (updated network)
+    - DomainMetaDataBot
     - ethicrawl (updated network)
     - FreeConnector (updated network)
     - GeneralRetrievalBot (updated network)
