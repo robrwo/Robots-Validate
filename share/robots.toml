@@ -6745,6 +6745,19 @@ network=[
   "74.125.215.96/27",
 ]
 
+[grounder]
+## Date: 2026-11-29
+## About: https://grounder.net/bot
+## Network: https://grounder.net/bot-ips.json
+agents=[
+  "Grounder/",
+  "Grounder-AgentCompliance/",
+  "Grounder-OAuth/",
+]
+network=[
+  "34.171.183.27/32"
+]
+
 [harambis]
 ## Date: 2026-10-15
 ## About: https://harambis.com/bot
