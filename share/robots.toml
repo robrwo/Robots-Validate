@@ -2282,6 +2282,20 @@ network=[
   "17.166.155.0/24",
 ]
 
+[aprycobot]
+## Date: 2026-11-30
+## About: https://apryco.com/bot
+## Network: https://apryco.com/bot/ips.json
+
+agents="AprycoBot"
+domain=".apryco.com"
+network=[
+  "46.4.88.87/32",
+  "23.88.37.78/32",
+  "23.88.34.247/32",
+  "167.233.108.67/32",
+]
+
 [archive-org]
 ## About: http://archive-it.org/files/site-owners.html
 
