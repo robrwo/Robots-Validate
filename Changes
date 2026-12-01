@@ -24,6 +24,7 @@ Revision history for {{ $dist->name }}:
     - PegasusKYA
     - RiverBot (added auth)
     - SPBoucherBot
+    - TagsOnBot
     - TechLeadsBot
     - YioopBot (added auth)
 

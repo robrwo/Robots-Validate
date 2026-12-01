@@ -9198,6 +9198,12 @@ network=[
   "198.251.100.79/32",
 ]
 
+[tagsonbot]
+## About: https://tagson.app/bot
+
+agents="TagsOnBot"
+auth="tagson.app"
+
 [taktikal]
 ## About: https://taktikal.fasttvltd.com/bot
 

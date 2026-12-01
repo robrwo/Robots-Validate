@@ -46,6 +46,7 @@ Changes for version v0.5.0 (2026-12-01)
         - PegasusKYA
         - RiverBot (added auth)
         - SPBoucherBot
+        - TagsOnBot
         - TechLeadsBot
         - YioopBot (added auth)
 
