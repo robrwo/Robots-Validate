@@ -9468,6 +9468,7 @@ network=[
 ## About: https://www.yioop.com/bot
 
 agents="YioopBot"
+auth="www.yioop.com"
 network=[
   "173.13.143.73/32",
   "173.13.143.74/31",
