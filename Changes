@@ -12,6 +12,7 @@ Revision history for {{ $dist->name }}:
     - DuckAssistBot (added auth)
     - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
     - GeedoShopProductFinder (added auth)
+    - IbouBot (added auth)
     - IntutivBot and IntutivBot-User
     - RiverBot (added auth)
     - SPBoucherBot

@@ -34,6 +34,7 @@ Changes for version v0.5.0 (2026-12-01)
         - DuckAssistBot (added auth)
         - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
         - GeedoShopProductFinder (added auth)
+        - IbouBot (added auth)
         - IntutivBot and IntutivBot-User
         - RiverBot (added auth)
         - SPBoucherBot
