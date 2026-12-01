@@ -7686,6 +7686,7 @@ network="91.99.61.80/32"
 ## Network: https://river.ai/riverbot.json
 
 agents="RiverBot"
+auth="river.ai"
 network=[
   "3.93.98.160/32",
   "3.93.250.231/32",
@@ -7788,6 +7789,7 @@ network=[
   "184.198.233.107/32",
   "184.198.238.119/32",
 ]
+
 
 [seekportbot]
 ## Date: 2026-11-25
