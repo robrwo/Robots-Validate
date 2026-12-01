@@ -2999,6 +2999,12 @@ network=[
   "9.234.97.96/28",
 ]
 
+[cialloso]
+## About: https://ciallo.so/about#spider
+
+agents=[ "CialloSoBot", "CialloRssBot" ]
+auth="ciallo.so"
+
 [claude]
 ## Date: 2026-11-25
 ## Network: https://claude.com/crawling/bots.json

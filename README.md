@@ -28,6 +28,7 @@ Changes for version v0.5.0 (2026-12-01)
     - Added support for web-bot-auth, GH#8.
     - Added or updated the robot rules for the following:
         - AprycoBot
+        - CialloSoBot and CialloRssBot
         - CrawlPriceIndexBot
         - DesearchBot
         - DuckAssistBot (added auth)
