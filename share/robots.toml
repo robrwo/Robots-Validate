@@ -7464,6 +7464,12 @@ network=[
   "95.217.57.136/32",
 ]
 
+[octensearchbot]
+## About: https://crawler.octen.ai/
+
+agents="OctenSearchBot"
+auth="crawler.octen.ai"
+
 [oi-crawler]
 ## About: https://openintel.nl/webcrawl/
 

@@ -17,6 +17,7 @@ Revision history for {{ $dist->name }}:
     - IbouBot (added auth)
     - IntutivBot and IntutivBot-User
     - IsonSearchBot (added auth)
+    - OctenSearchBot
     - RiverBot (added auth)
     - SPBoucherBot
 
