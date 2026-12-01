@@ -27,6 +27,7 @@ Changes for version v0.5.0 (2026-12-01)
 - Enhancements
     - Added support for web-bot-auth, GH#8.
     - Added or updated the robot rules for the following:
+        - AIWebIndex (added auth and updated agent strings)
         - AprycoBot
         - CialloSoBot and CialloRssBot
         - CrawlPriceIndexBot

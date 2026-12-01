@@ -5,6 +5,7 @@ Revision history for {{ $dist->name }}:
   - Added support for web-bot-auth, GH#8.
 
   - Added or updated the robot rules for the following:
+    - AIWebIndex (added auth and updated agent strings)
     - AprycoBot
     - CialloSoBot and CialloRssBot
     - CrawlPriceIndexBot

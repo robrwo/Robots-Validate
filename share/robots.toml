@@ -7264,7 +7264,8 @@ network=[
 ## About: https://www.lyrenth.com/bot
 ## Network: https://www.lyrenth.com/bot/ip-ranges.json
 
-agents="AIWebIndex"
+agents=[ "AIWebIndex/", "AIWebIndex-Agent/" ]
+auth="api.lyrenth.com"
 domain=".lyrenth.com"
 network=[
   "46.224.73.201/32",
