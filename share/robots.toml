@@ -3785,6 +3785,7 @@ network=[
 agents=[
   "DuckAssistBot",
 ]
+auth="assistbot.duckduckgo.com"
 network=[
   "104.43.54.127/32",
   "104.43.55.116/32",

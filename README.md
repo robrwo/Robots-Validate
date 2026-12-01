@@ -30,6 +30,7 @@ Changes for version v0.5.0 (2026-12-01)
         - AprycoBot
         - CrawlPriceIndexBot
         - DesearchBot
+        - DuckAssistBot (added auth)
         - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
         - IntutivBot and IntutivBot-User
         - RiverBot (added auth)
