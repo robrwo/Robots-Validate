@@ -7060,6 +7060,7 @@ domain=".1and1.org"
 ## Network: https://search.isonai.com/bot/ips.json
 
 agents="IsonSearchBot"
+auth="search.isonai.com"
 network=[
   "103.121.17.220/32",
   "103.150.197.169/32",
