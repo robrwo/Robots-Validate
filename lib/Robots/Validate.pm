@@ -512,11 +512,13 @@ sub validate( $self, $ip, $agent = undef, $opts = undef ) {
         $ip   =  $ip->{REMOTE_ADDR};
     }
 
+    $opts //= {};
+
     if ( !$opts->{no_cache} && $self->has_cache ) {
-        return $self->_cache_compute( $ip, $agent, $opts // { } );
+        return $self->_cache_compute( $ip, $agent, $opts );
     }
 
-    return $self->_revalidate( $ip, $agent // "" );
+    return $self->_revalidate( $ip, $agent // "", $opts );
 }
 
 # Note: we implement our own _cache_compute method rather than use the CHI compute method so that we can modify the
@@ -538,7 +540,7 @@ sub _cache_compute( $self, $ip, $agent, $opts ) {
     my $value = $cache->get( $key, %get_opts );
     unless ( defined $value ) {
 
-        $value = $self->_revalidate( $ip, $agent // "" );
+        $value = $self->_revalidate( $ip, $agent // "", \%set_opts );
         if ( $value || $opts->{cache_failure} ) {
             $set_opts{expires_in} = $opts->{cache_failure}
               if !$value && $opts->{cache_failure} && $opts->{cache_failure} ne "1";
@@ -556,14 +558,14 @@ sub _revalidate( $self, @args ) {
     return $self->$method(@args);
 }
 
-sub _first_revalidate( $self, $ip, $agent ) {
+sub _first_revalidate( $self, $ip, $agent, $opts ) {
 
     if ( $agent ne "" ) {
 
         $self->_agents; # ensure agents are instantiated
 
         if ( my $str = $self->_first_match( lc $agent ) ) {
-            my $res = $self->_validators->{$str}->($ip);
+            my $res = $self->_validators->{$str}->( $ip, $opts );
             my $rule = $res && $self->index->{$res};
             if ( $rule && $rule->{ignore} ) {
                 return undef;
@@ -583,7 +585,7 @@ sub _first_revalidate( $self, $ip, $agent ) {
     return undef;
 }
 
-sub _relaxed_revalidate( $self, $ip, $agent ) {
+sub _relaxed_revalidate( $self, $ip, $agent, $opts ) {
 
     if ( $agent ne "" ) {
 
@@ -597,7 +599,7 @@ sub _relaxed_revalidate( $self, $ip, $agent ) {
         for my $str (@matches) {
             my $fn = $self->_validators->{$str};
             next if exists $seen{ refaddr $fn };
-            my $res = $seen{ refaddr $fn } = $fn->($ip);
+            my $res = $seen{ refaddr $fn } = $fn->( $ip, $opts );
             unless ($res) {
                 $fails++ if defined $res;
                 next;
@@ -623,7 +625,7 @@ sub _relaxed_revalidate( $self, $ip, $agent ) {
     return undef;
 }
 
-sub _strict_revalidate( $self, $ip, $agent ) {
+sub _strict_revalidate( $self, $ip, $agent, $opts ) {
 
     if ( $agent ne "" ) {
 
@@ -637,7 +639,7 @@ sub _strict_revalidate( $self, $ip, $agent ) {
         for my $str (@matches) {
             my $fn = $self->_validators->{$str};
             next if exists $seen{ refaddr $fn };
-            my $res = $seen{ refaddr $fn } = $fn->($ip);
+            my $res = $seen{ refaddr $fn } = $fn->( $ip, $opts );
             next unless defined $res;
             my $rule = $res && $self->index->{$res};
             next if $rule && $rule->{ignore};
@@ -699,7 +701,7 @@ sub _add_rule( $self, $rule ) {
 
     if ( $rule->{ignore} ) {
 
-        push @fns, set_subname "_ignore_${name}", sub($) { 1 };
+        push @fns, set_subname "_ignore_${name}", sub($,$) { 1 };
 
     }
     else {
@@ -711,7 +713,7 @@ sub _add_rule( $self, $rule ) {
 
             $self->_add_network( $_, $name ) for ( $network->@* );
 
-            push @fns, set_subname "_check_ip_${name}", sub($ip) { $self->_check_ip( $name, $ip ) };
+            push @fns, set_subname "_check_ip_${name}", sub( $ip, $opt ) { $self->_check_ip( $name, $ip, $opt ) };
         }
 
         if ($domain) {
@@ -727,11 +729,11 @@ sub _add_rule( $self, $rule ) {
 
             if ( is_plain_arrayref($domain) ) {
                 my @res = map { _to_regexp($_) } $domain->@*;
-                $fn = sub($ip) { $self->_check_dns( $name => \@res, $ip ) };
+                $fn = sub($ip,$) { $self->_check_dns( $name => \@res, $ip ) };
             }
             else {
                 my $re = _to_regexp($domain);
-                $fn = sub($ip) { $self->_check_dns( $name => $re, $ip ) };
+                $fn = sub($ip,$) { $self->_check_dns( $name => $re, $ip ) };
             }
 
             push @fns, set_subname "_check_dns_${name}", $fn;
@@ -746,15 +748,15 @@ sub _add_rule( $self, $rule ) {
         my $fn = set_subname "_verify_${name}", (
 
             ( @fns == 1 )
-            ? sub($ip) { $fns[0]->($ip) and $name }
+            ? sub( $ip, $opt ) { $fns[0]->( $ip, $opt ) and $name }
             : (
 
                 $type eq "any"
-                ? sub($ip) {
-                    any { $_->($ip) } @fns and $name;
+                ? sub( $ip, $opt ) {
+                    any { $_->( $ip, $opt ) } @fns and $name;
                   }
-                : sub($ip) {
-                    all { $_->($ip) } @fns and $name;
+                : sub( $ip, $opt ) {
+                    all { $_->( $ip, $opt ) } @fns and $name;
                 }
             )
         );
@@ -795,7 +797,7 @@ sub _match_ip( $self, $ip ) {
     return $self->_match_string( $ip );
 }
 
-sub _check_ip( $self, $name, $ip ) {
+sub _check_ip( $self, $name, $ip, $ ) {
     my $check = $self->_match_ip($ip);
     return $name if $check && $check eq $name;
     return undef;
