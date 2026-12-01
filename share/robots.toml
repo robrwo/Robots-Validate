@@ -7183,6 +7183,12 @@ network=[
   "35.202.5.108/32",
 ]
 
+[keystonebot]
+## About: https://www.stibnite.co/crawler
+
+agents=[ "KeystoneBot/", "KeystoneSignals-A3/" ]
+auth="www.stibnite.co"
+
 [kosobot]
 ## Date: 2026-11-27
 ## About: https://koso.ai/bot
