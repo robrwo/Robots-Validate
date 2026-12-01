@@ -7104,6 +7104,12 @@ network=[
   "209.151.156.194",
 ]
 
+[kamatabot]
+## About: https://api.kamata.ai/bot
+
+agents="KamataBot/"
+auth="api.kamata.ai"
+
 [kauper]
 ## Date: 2026-11-25
 ## About: https://kaupr.com/about/crawler
