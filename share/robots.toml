@@ -7245,6 +7245,12 @@ network=[
   "51.77.32.93/32",
 ]
 
+[lockleybot]
+## About: https://lockley.ai/bot
+
+agents="LockleyBot"
+auth="lockley.ai"
+
 [lohisoft]
 agents="LohiSoftBot"
 domain=".bot.lohisoft.com"
