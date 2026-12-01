@@ -42,6 +42,7 @@ agents=[
   "AhrefsSiteAudit",
   "YepBot",
 ]
+auth="ahrefs.com"
 domain=[
   ".ahrefs.com",
   ".ahrefs.net",
