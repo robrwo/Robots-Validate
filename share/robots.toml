@@ -6852,6 +6852,12 @@ network=[
 agents="ev-crawler"
 domain=".headline.com"
 
+[homininbot]
+## About: https://hominin.com/bot
+
+agents="HomininBot"
+auth="hominin.com"
+
 [hubspot]
 ## See-Also: https://www.hubspot.com
 
