@@ -4320,6 +4320,12 @@ network=[
   "2600:1f18:100d:9f00::/52",
 ]
 
+[emisarbot]
+## About: https://emissar.ai/bot
+
+agents="EmissarBot/"
+auth="emissar.ai"
+
 [ethicrawl]
 ## Date: 2026-11-25
 ## About: http://ethicrawl.ai/crawler
