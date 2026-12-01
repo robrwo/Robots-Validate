@@ -43,17 +43,22 @@ our $VERSION = 'v0.5.0';
 
   use Robots::Validate;
 
-  my $rv = Robots::Validate->new;
+  use LWP::UserAgent::Cached;
+
+  my $rv = Robots::Validate->new(
+    user_agent => LWP::UserAgent::Cached->new( ... ),
+    cache      => CHI->new( ... ),
+  );
 
   ...
 
-  if ( my $res = $rs->validate( $ip, $user_agent ) ) {
+  if ( my $res = $rs->validate( $env ) ) {
      ...
   }
 
 =head1 DESCRIPTION
 
-This module allows one to validate a robot user-agent string against the IP addresses.
+This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
 =attr resolver
 

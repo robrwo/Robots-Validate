@@ -7,18 +7,23 @@ Robots::Validate - Validate that IP addresses are associated with known robots
 ```perl
 use Robots::Validate;
 
-my $rv = Robots::Validate->new;
+use LWP::UserAgent::Cached;
+
+my $rv = Robots::Validate->new(
+  user_agent => LWP::UserAgent::Cached->new( ... ),
+  cache      => CHI->new( ... ),
+);
 
 ...
 
-if ( my $res = $rs->validate( $ip, $user_agent ) ) {
+if ( my $res = $rs->validate( $env ) ) {
    ...
 }
 ```
 
 # DESCRIPTION
 
-This module allows one to validate a robot user-agent string against the IP addresses.
+This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
 # RECENT CHANGES
 
@@ -51,6 +56,8 @@ Changes for version v0.5.0 (2026-12-01)
         - TechLeadsBot
         - threadsearch
         - YioopBot (added auth)
+- Documentation
+    - Updated SYNOPSIS and DESCRIPTION.
 
 See the `Changes` file for more details.
 
