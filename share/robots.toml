@@ -4425,6 +4425,7 @@ network=[
 [geedo]
 agents="GeedoShopProductFinder"
 domain=".geedo.com"
+auth="geedo.com"
 network="83.99.206.0/24"
 
 [generalretrievalbot]
