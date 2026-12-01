@@ -2288,6 +2288,7 @@ network=[
 ## Network: https://apryco.com/bot/ips.json
 
 agents="AprycoBot"
+auth="apryco.com"
 domain=".apryco.com"
 network=[
   "46.4.88.87/32",
