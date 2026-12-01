@@ -3215,6 +3215,12 @@ network=[
   "92.118.208.185/32",
 ]
 
+[desearchbot]
+## About: https://www.desearch.ai/crawler
+
+agents="DesearchBot"
+auth="www.desearch.ai"
+
 [dnscrawler]
 ## Note: the UA string contains a link to a web server at the specific IP, e.g. https://crawler-us-ma-001.dns-stats.info/
 

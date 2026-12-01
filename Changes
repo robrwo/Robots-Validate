@@ -7,6 +7,7 @@ Revision history for {{ $dist->name }}:
   - Added or updated the robot rules for the following:
     - AprycoBot
     - CrawlPriceIndexBot
+    - DesearchBot
     - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
     - SPBoucherBot
 

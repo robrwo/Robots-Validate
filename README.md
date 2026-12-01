@@ -29,6 +29,7 @@ Changes for version v0.5.0 (2026-12-01)
     - Added or updated the robot rules for the following:
         - AprycoBot
         - CrawlPriceIndexBot
+        - DesearchBot
         - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
         - SPBoucherBot
 
