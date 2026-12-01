@@ -9203,6 +9203,12 @@ network=[
 agents="Taktikal-Scanner"
 domain=".scanner.fasttvltd.com"
 
+[techleadsbot]
+## About: https://techleads.fyi/bot
+
+agents="TechLeadsBot"
+auth="techleads.fyi"
+
 [telegram]
 ## Note: the user-agent string is "TelegramBot (like TwitterBot)" so do not use "TwitterBot" for anything else
 
