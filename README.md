@@ -22,11 +22,13 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.4.19 (2026-12-01)
+Changes for version v0.5.0 (2026-12-01)
 
 - Enhancements
+    - Added support for web-bot-auth, GH#8.
     - Added or updated the robot rules for the following:
         - AprycoBot
+        - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
         - SPBoucherBot
 
 See the `Changes` file for more details.
