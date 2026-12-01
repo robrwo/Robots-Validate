@@ -4311,6 +4311,24 @@ network=[
   "83.217.175.180/32",
 ]
 
+[exasearch]
+## About: https://crawler.exa.ai/
+
+agents="ExaSearchBot/"
+auth="crawler.exa.ai"
+
+[exasearch-images]
+## About: https://images.crawler.exa.ai/
+
+agents="ExaSearchBot-Images/"
+auth="images.crawler.exa.ai"
+
+[exauser]
+## About: https://exauser.crawler.exa.ai/
+
+agents="ExaUser/"
+auth="exauser.crawler.exa.ai"
+
 [facebook]
 ## About: https://developers.facebook.com/docs/sharing/webmasters/web-crawlers
 ##
