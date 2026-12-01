@@ -7561,6 +7561,12 @@ network=[
   "193.224.0.0/15",
 ]
 
+[papcheckerbot]
+## About: https://papchecker.com/bot
+
+agents=[ "PAPCheckerBot/", "poppy-validator/" ]
+auth="papchecker.com"
+
 [pactmeshbot]
 ## Date: 2026-11-25
 ## About: https://bot.pactmesh.net/

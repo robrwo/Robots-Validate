@@ -19,6 +19,7 @@ Revision history for {{ $dist->name }}:
     - IsonSearchBot (added auth)
     - LockleyBot
     - OctenSearchBot
+    - PAPCheckerBot
     - RiverBot (added auth)
     - SPBoucherBot
     - YioopBot (added auth)

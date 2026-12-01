@@ -41,6 +41,7 @@ Changes for version v0.5.0 (2026-12-01)
         - IsonSearchBot (added auth)
         - LockleyBot
         - OctenSearchBot
+        - PAPCheckerBot
         - RiverBot (added auth)
         - SPBoucherBot
         - YioopBot (added auth)
