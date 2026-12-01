@@ -9222,6 +9222,12 @@ auth="techleads.fyi"
 agents="TelegramBot"
 domain=".telegram.org"
 
+[threadsearch]
+## About: https://threadsearch.app/crawler
+
+agents="threadsearch/"
+auth="threadsearch.app"
+
 [tineye]
 ## About: +http://www.tineye.com/cr.html
 ## Note: there may be other IP addresses

@@ -48,6 +48,7 @@ Changes for version v0.5.0 (2026-12-01)
         - SPBoucherBot
         - TagsOnBot
         - TechLeadsBot
+        - threadsearch
         - YioopBot (added auth)
 
 See the `Changes` file for more details.
