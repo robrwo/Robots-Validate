@@ -2601,6 +2601,7 @@ network=[
 
 [chatgpt]
 ## Date: 2026-11-25
+## About: https://developers.openai.com/api/docs/bots
 ## Network: https://openai.com/gptbot.json
 
 agents="GPTBot"
@@ -2627,6 +2628,7 @@ network=[
 
 [chatgpt-user]
 ## Date: 2026-11-25
+## About: https://developers.openai.com/api/docs/bots
 ## Network: https://openai.com/chatgpt-user.json
 
 agents="ChatGPT-User"
