@@ -9,6 +9,7 @@ use Moo 1;
 use Algorithm::AhoCorasick::SearchMachine;
 use File::ShareDir qw( dist_file );
 use File::Slurper  qw( read_binary );
+use HTTP::Message::Signature v0.2.0;
 use List::Util     1.33 qw( all any );
 use Module::Load qw( load );
 use Net::DNS::Resolver;
@@ -219,6 +220,10 @@ Also note that the TOML format will require slashes to be escaped, e.g.
 =item network
 
 This is an array reference of CIDR network blocks.
+
+=item auth
+
+This is hostname of the signature-agent, if the robot is validated using web-bot-auth.
 
 =item match
 
@@ -439,6 +444,24 @@ has max_matches => (
     default => 4,
 );
 
+=attr user_agent
+
+This is an optional user agent, used for retrieving public keys for validating signatures.
+
+Ideally this should be a caching user-agent.
+
+=attr has_user_agent
+
+This is true if the user agent is specified in the constructor.
+
+=cut
+
+has user_agent => (
+    is        => 'ro',
+    isa       => InstanceOf ['LWP::UserAgent'],
+    predicate => 1,
+);
+
 =method validate
 
   my $result = $rv->validate( $ip, $agent, \%opts );
@@ -541,10 +564,16 @@ sub _cache_compute( $self, $ip, $agent, $opts ) {
     my $value = $cache->get( $key, %get_opts );
     unless ( defined $value ) {
 
-        $value = $self->_revalidate( $ip, $agent // "", \%set_opts );
+        $value = $self->_revalidate( $ip, $agent // "", $opts );
         if ( $value || $opts->{cache_failure} ) {
-            $set_opts{expires_in} = $opts->{cache_failure}
-              if !$value && $opts->{cache_failure} && $opts->{cache_failure} ne "1";
+            if ( $value ) {
+                if ( my $time = $opts->{expires_at} ) {
+                    $set_opts{expires_at} = $time;
+                }
+            }
+            elsif ( $opts->{cache_failure} && $opts->{cache_failure} ne "1" ) {
+                $set_opts{expires_in} = $opts->{cache_failure};
+            }
             $cache->set( $key, $value, \%set_opts );
         }
 
@@ -738,7 +767,15 @@ sub _add_rule( $self, $rule ) {
             }
 
             push @fns, set_subname "_check_dns_${name}", $fn;
-        }
+       }
+
+       if (my $auth = $rule->{auth}) {
+
+           my $fn = sub($ip,$opts) { $self->_check_signature( $name, $auth, $opts ) };
+           push @fns, set_subname "_check_signature_${name}", $fn;
+
+       }
+
     }
 
     if (@fns) {
@@ -782,6 +819,48 @@ sub _add_rule( $self, $rule ) {
         die "no rules found for ${name}";
 
     }
+
+}
+
+sub _check_signature( $self, $name, $auth, $opts ) {
+
+    return try {
+
+        my $env = $opts->{env} or die "missing environment\n";
+
+        my $sig = HTTP::Message::Signature->new(
+            message          => $env,
+            require_tag      => "web-bot-auth",
+            maybe user_agent => $self->has_user_agent ? $self->user_agent : undef,
+        );
+
+        return undef unless $sig->has_signature;
+
+        if ( $sig->signature_agent_uri->authority ne $auth ) {
+            warn "mismatched authority";
+            return 0;
+        }
+
+        if ( $sig->verify ) {
+
+            my $input = $sig->_get_input_from_label( $sig->_get_default_label );
+            if ( my $expires = $input->params->get("expires") ) {
+                $opts->{expires_at} = $expires->value;
+            }
+
+            return $name;
+        }
+        else {
+            return 0;
+        }
+
+    }
+    catch {
+
+        warn $_;
+        return undef;
+
+    };
 
 }
 
