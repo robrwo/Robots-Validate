@@ -9028,6 +9028,7 @@ network=[
 ## Network: https://docs.parallel.ai/resources/shapbot.json
 
 agents="ShapBot"
+auth="shapbot.parallel.ai"
 network=[
   "23.251.146.115/32",
   "34.9.172.22/32",
