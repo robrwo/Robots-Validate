@@ -9041,6 +9041,15 @@ network=[
 agents="Sogou"
 domain=".crawl.sogou.com"
 
+[spboucherbot]
+## Date: 2026-12-01
+## About: https://bot.spboucher.ai/bot
+## Network: https://bot.spboucher.ai/ips.json
+## Query: .egress_ips[]
+
+agents="SPBoucherBot"
+network="51.161.112.85"
+
 [speroll]
 ## About: https://crawler.speroll.com/crawler
 

@@ -22,11 +22,12 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.4.19 (2026-11-30)
+Changes for version v0.4.19 (2026-12-01)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - AprycoBot
+        - SPBoucherBot
 
 See the `Changes` file for more details.
 
