@@ -35,7 +35,7 @@ our $VERSION = 'v0.5.0';
 
 =begin :prelude
 
-=for stopwords Aho CIDR Corasick GoogleBot TOML dotless googlebot iMessage superstrings validator yacybot
+=for stopwords Aho CIDR Corasick GoogleBot TOML dotless googlebot iMessage superstrings validator yacybot auth
 
 =end :prelude
 
