@@ -8,6 +8,7 @@ Revision history for {{ $dist->name }}:
     - AIWebIndex (added auth and updated agent strings)
     - AprycoBot
     - CialloSoBot and CialloRssBot
+    - Cloudflare-AgentReadiness
     - CrawlPriceIndexBot
     - DesearchBot
     - DuckAssistBot (added auth)

@@ -3046,6 +3046,12 @@ network=[
   "143.110.230.182/32",
 ]
 
+[cloudflate-agentreadiness]
+## About: https://web-bot-auth.chambers.cfdata.org/
+
+agents="Cloudflare-AgentReadiness"
+auth="web-bot-auth.chambers.cfdata.org"
+
 [clueweb]
 ## About: https://boston.lti.cs.cmu.edu/CMU-ClueWeb-Crawler/
 

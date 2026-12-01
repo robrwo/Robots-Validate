@@ -30,6 +30,7 @@ Changes for version v0.5.0 (2026-12-01)
         - AIWebIndex (added auth and updated agent strings)
         - AprycoBot
         - CialloSoBot and CialloRssBot
+        - Cloudflare-AgentReadiness
         - CrawlPriceIndexBot
         - DesearchBot
         - DuckAssistBot (added auth)
