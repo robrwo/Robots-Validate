@@ -36,6 +36,7 @@ Changes for version v0.5.0 (2026-12-01)
         - EmissarBot
         - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
         - GeedoShopProductFinder (added auth)
+        - GeneralRetrievalBot (added auth)
         - IbouBot (added auth)
         - IntutivBot and IntutivBot-User
         - IsonSearchBot (added auth)

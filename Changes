@@ -14,6 +14,7 @@ Revision history for {{ $dist->name }}:
     - EmissarBot
     - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
     - GeedoShopProductFinder (added auth)
+    - GeneralRetrievalBot (added auth)
     - IbouBot (added auth)
     - IntutivBot and IntutivBot-User
     - IsonSearchBot (added auth)

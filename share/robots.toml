@@ -4440,6 +4440,7 @@ network="83.99.206.0/24"
 ## About: https://generalretrieval.com/bot
 ## Network: https://keys.generalretrieval.com/crawler-ips.json
 
+auth="keys.generalretrieval.com"
 domain=".crawl.generalretrieval.com"
 agents=[
   "GeneralRetrievalBot",
