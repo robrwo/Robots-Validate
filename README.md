@@ -58,8 +58,11 @@ Changes for version v0.5.0 (2026-12-01)
         - YioopBot (added auth)
 - Documentation
     - Updated SYNOPSIS and DESCRIPTION.
+    - Added an UPGRADING section.
 
 See the `Changes` file for more details.
+
+Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
 
 # REQUIREMENTS
 

@@ -60,11 +60,31 @@ our $VERSION = 'v0.5.0';
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
+=head1 UPGRADING
+
+Since v0.5.0, Robots::Validate supports web-bot-auth, which requires a user agent to retrieve public keys.
+
+Any subclass of L<LWP::UserAgent> can be used for the L</user_agent> attribute.
+We recommend a version that supports caching.
+
+If you want to disable this feature, remove all rules from F<robots.toml> that use the C<auth> key.
+
+If you intend to use these rules for versions of Robots::Validate before v0.5.0, then you should also remove these rules.
+
 =attr resolver
 
 This is the L<Net::DNS::Resolver> object used for DNS lookups.
 
 This can only be set via the constructor.
+
+=begin :readme
+
+=head1 append:RECENT CHANGES
+
+Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
+
+=end :readme
+
 
 =cut
 
