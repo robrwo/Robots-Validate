@@ -7593,6 +7593,12 @@ network=[
 agents="PartnexRadarBot"
 domain=".getpartnex.com"
 
+[paymerchantbot]
+## About: https://bot.payme.io
+
+agents="PayMeMerchantBot/"
+auth="bot.payme.io"
+
 [pceuropa]
 ## Date: 2026-11-25
 ## About: https://pceuropa.net/bot

@@ -3,6 +3,7 @@ Revision history for {{ $dist->name }}:
 {{$NEXT}}
   [Enhancements]
   - Added or updated the robot rules for the following:
+    - PayMeMerchantBot
     - ShapBot (added auth)
 
 v0.5.0    2026-12-01 19:39:21+00:00 Europe/London (TRIAL RELEASE)
