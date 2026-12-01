@@ -7025,6 +7025,20 @@ network=[
   "2604:a880:800:14::5633:c000/124",
 ]
 
+[intuitivbot]
+## About: https://inferrai-new.vercel.app/bot
+## See-Also: https://app.intutiv.ai/bot
+
+agents="IntutivBot/"
+auth="intutiv-crawler.fly.dev"
+
+[intuitivbot-user]
+## About: https://inferrai-new.vercel.app/bot
+## See-Also: https://app.intutiv.ai/bot
+
+agents="IntutivBot-User/"
+auth="app.intutiv.ai"
+
 [ionos]
 ## About: https://www.ionos.de/terms-gtc/faq-crawler-en/
 
@@ -7789,7 +7803,6 @@ network=[
   "184.198.233.107/32",
   "184.198.238.119/32",
 ]
-
 
 [seekportbot]
 ## Date: 2026-11-25

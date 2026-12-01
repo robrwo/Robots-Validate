@@ -31,6 +31,7 @@ Changes for version v0.5.0 (2026-12-01)
         - CrawlPriceIndexBot
         - DesearchBot
         - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
+        - IntutivBot and IntutivBot-User
         - RiverBot (added auth)
         - SPBoucherBot
 
