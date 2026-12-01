@@ -7597,6 +7597,12 @@ network=[
   "185.56.209.219/32",
 ]
 
+[pegasuskya]
+## About: https://pegasuskya.ai/our-agent
+
+agents="PegasusKYA"
+auth="pegasuskya.ai"
+
 [perplexity]
 ## Date: 2026-11-25
 ## About: https://docs.perplexity.ai/docs/resources/perplexity-crawlers

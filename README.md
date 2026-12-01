@@ -42,6 +42,7 @@ Changes for version v0.5.0 (2026-12-01)
         - LockleyBot
         - OctenSearchBot
         - PAPCheckerBot
+        - PegasusKYA
         - RiverBot (added auth)
         - SPBoucherBot
         - YioopBot (added auth)
