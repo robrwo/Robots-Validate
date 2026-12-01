@@ -3084,6 +3084,12 @@ network=[
   "157.1.136.8/30",
 ]
 
+[crawlpriceindex]
+## About: https://crawlpriceindex.com/methodology
+
+agents="CrawlPriceIndexBot/"
+auth="crawlpriceindex.com"
+
 [criteobot]
 ## Date: 2026-10-19
 ## About: https://www.criteo.com/criteo-crawler/
