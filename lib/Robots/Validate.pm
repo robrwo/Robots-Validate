@@ -508,8 +508,9 @@ sub validate( $self, $ip, $agent = undef, $opts = undef ) {
     }
 
     if ( is_plain_hashref($ip) && !$agent ) {
-        $agent = $ip->{HTTP_USER_AGENT};
-        $ip   =  $ip->{REMOTE_ADDR};
+        $agent       = $ip->{HTTP_USER_AGENT};
+        $opts->{env} = $ip;
+        $ip          = $ip->{REMOTE_ADDR};
     }
 
     $opts //= {};
