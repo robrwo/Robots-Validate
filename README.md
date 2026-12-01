@@ -38,6 +38,7 @@ This module lists the following modules as runtime dependencies:
 - [Algorithm::AhoCorasick::SearchMachine](https://metacpan.org/pod/Algorithm%3A%3AAhoCorasick%3A%3ASearchMachine)
 - [File::ShareDir](https://metacpan.org/pod/File%3A%3AShareDir)
 - [File::Slurper](https://metacpan.org/pod/File%3A%3ASlurper)
+- [HTTP::Message::Signature](https://metacpan.org/pod/HTTP%3A%3AMessage%3A%3ASignature) version v0.2.0 or later
 - [List::Util](https://metacpan.org/pod/List%3A%3AUtil) version 1.33 or later
 - [Module::Load](https://metacpan.org/pod/Module%3A%3ALoad)
 - [Moo](https://metacpan.org/pod/Moo) version 1 or later

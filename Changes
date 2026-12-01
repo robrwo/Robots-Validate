@@ -2,8 +2,11 @@ Revision history for {{ $dist->name }}:
 
 {{$NEXT}}
   [Enhancements]
+  - Added support for web-bot-auth, GH#8.
+
   - Added or updated the robot rules for the following:
     - AprycoBot
+    - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
     - SPBoucherBot
 
 v0.4.18   2026-11-29 12:59:26+00:00 Europe/London
