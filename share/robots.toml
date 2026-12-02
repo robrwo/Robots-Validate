@@ -6937,7 +6937,7 @@ agents=[
 ## Network: https://ibou.io/iboubot-ip-ranges.json
 
 agents="IbouBot"
-auth="iboi.io"
+auth="ibou.io"
 domain=".ibou.io"
 network=[
   "217.113.196.0/24",
