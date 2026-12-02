@@ -25,31 +25,6 @@ if ( my $res = $rs->validate( $env ) ) {
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
-# RECENT CHANGES
-
-Changes for version v0.5.1 (2026-12-02)
-
-- Enhancements
-    - Added or updated the robot rules for the following:
-        - AhrefsBot (added auth)
-        - Cloudflare-AgentReadiness (fixed typo)
-        - Epochal-Search and Epochal-User
-        - EureakaSearch and EureakaGPT
-        - HomininBot
-        - HostSherlock (added auth and alternate agent names)
-        - KamataBot
-        - KeystoneBot and KeystoneSignals
-        - LargerioBot
-        - PayMeMerchantBot
-        - ShapBot and Shap-User (added auth)
-    - Removed robot rules for the following:
-        - StyneBot
-        - Mokapot
-
-See the `Changes` file for more details.
-
-Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
