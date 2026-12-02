@@ -4336,6 +4336,19 @@ network=[
 agents="EmissarBot/"
 auth="emissar.ai"
 
+[epochal]
+## Date: 2026-12-02
+## About: https://crawler.epochal.com/
+## Network: https://crawler.epochal.com/crawler/epochal-search.json
+
+agents=[ "Epochal-Search/", "Epochal-User/" ]
+network=[
+  "129.153.73.166/32",
+  "144.24.14.84/32",
+  "161.153.35.148/32",
+  "129.153.206.251/32",
+]
+
 [ethicrawl]
 ## Date: 2026-11-25
 ## About: http://ethicrawl.ai/crawler
