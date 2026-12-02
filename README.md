@@ -32,6 +32,7 @@ Changes for version v0.5.1 (2026-12-02)
 - Enhancements
     - Added or updated the robot rules for the following:
         - AhrefsBot (added auth)
+        - Cloudflare-AgentReadiness (fixed typo)
         - Epochal-Search and Epochal-User
         - EureakaSearch and EureakaGPT
         - HomininBot

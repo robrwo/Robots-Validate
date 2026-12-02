@@ -3049,7 +3049,7 @@ network=[
   "143.110.230.182/32",
 ]
 
-[cloudflate-agentreadiness]
+[cloudflare-agentreadiness]
 ## About: https://web-bot-auth.chambers.cfdata.org/
 
 agents="Cloudflare-AgentReadiness"
