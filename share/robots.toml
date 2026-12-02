@@ -7210,6 +7210,12 @@ agents="KosoBot"
 domain=[ ".koov.tech", ".koso.ai" ]
 network="174.129.148.39"
 
+[largerio]
+## About: https://larger.io/bot
+
+agents="LargerioBot/"
+domain=".larger.io"
+
 [liberaitebot]
 ## Date: 2026-11-19
 ## About: https://liberaite.com/bot.html

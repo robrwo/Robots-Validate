@@ -36,6 +36,7 @@ Changes for version v0.5.1 (2026-12-02)
         - HomininBot
         - KamataBot
         - KeystoneBot and KeystoneSignals
+        - LargerioBot
         - PayMeMerchantBot
         - ShapBot (added auth)
 

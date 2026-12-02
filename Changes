@@ -8,6 +8,7 @@ Revision history for {{ $dist->name }}:
     - HomininBot
     - KamataBot
     - KeystoneBot and KeystoneSignals
+    - LargerioBot
     - PayMeMerchantBot
     - ShapBot (added auth)
 
