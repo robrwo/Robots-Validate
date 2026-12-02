@@ -13,7 +13,7 @@ Revision history for {{ $dist->name }}:
     - KeystoneBot and KeystoneSignals
     - LargerioBot
     - PayMeMerchantBot
-    - ShapBot (added auth)
+    - ShapBot and Shap-User (added auth)
 
   - Removed robot rules for the following:
     - StyneBot

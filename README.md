@@ -41,7 +41,7 @@ Changes for version v0.5.1 (2026-12-02)
         - KeystoneBot and KeystoneSignals
         - LargerioBot
         - PayMeMerchantBot
-        - ShapBot (added auth)
+        - ShapBot and Shap-User (added auth)
     - Removed robot rules for the following:
         - StyneBot
 
