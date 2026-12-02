@@ -31,6 +31,9 @@ Changes for version v0.5.2 (2026-12-02)
 
 - Bug Fixes
     - Fixed typo in auth rule for IbouBot.
+- Enhancements
+    - Removed robot rules for the following:
+        - StractBot
 
 See the `Changes` file for more details.
 

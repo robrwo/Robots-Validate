@@ -4,6 +4,10 @@ Revision history for {{ $dist->name }}:
   [Bug Fixes]
   - Fixed typo in auth rule for IbouBot.
 
+  [Enhancements]
+  - Removed robot rules for the following:
+    - StractBot
+
 v0.5.1    2026-12-02 17:36:59+00:00 Europe/London
   [Enhancements]
   - Added or updated the robot rules for the following:

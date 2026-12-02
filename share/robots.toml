@@ -9223,10 +9223,6 @@ network=[
   "15.204.142.87",
 ]
 
-[stractbot]
-agents="StractBot"
-domain=".stract.com"
-
 [syntoradatabot]
 ## Date: 2026-09-28
 ## About: https://syntoradata.com/bot
