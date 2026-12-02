@@ -27,38 +27,16 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.5.0 (2026-12-01)
+Changes for version v0.5.1 (2026-12-02)
 
 - Enhancements
-    - Added support for web-bot-auth, GH#8.
     - Added or updated the robot rules for the following:
-        - AIWebIndex (added auth and updated agent strings)
-        - AprycoBot
-        - CialloSoBot and CialloRssBot
-        - Cloudflare-AgentReadiness
-        - CrawlPriceIndexBot
-        - DesearchBot
-        - DuckAssistBot (added auth)
-        - EmissarBot
-        - ExaSearchBot, ExaSearchBot-Images and ExaSearchUser
-        - GeedoShopProductFinder (added auth)
-        - GeneralRetrievalBot (added auth)
-        - IbouBot (added auth)
-        - IntutivBot and IntutivBot-User
-        - IsonSearchBot (added auth)
-        - LockleyBot
-        - OctenSearchBot
-        - PAPCheckerBot
-        - PegasusKYA
-        - RiverBot (added auth)
-        - SPBoucherBot
-        - TagsOnBot
-        - TechLeadsBot
-        - threadsearch
-        - YioopBot (added auth)
-- Documentation
-    - Updated SYNOPSIS and DESCRIPTION.
-    - Added an UPGRADING section.
+        - AhrefsBot (added auth)
+        - HomininBot
+        - KamataBot
+        - KeystoneBot and KeystoneSignals
+        - PayMeMerchantBot
+        - ShapBot (added auth)
 
 See the `Changes` file for more details.
 
