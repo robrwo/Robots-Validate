@@ -44,6 +44,7 @@ Changes for version v0.5.1 (2026-12-02)
         - ShapBot and Shap-User (added auth)
     - Removed robot rules for the following:
         - StyneBot
+        - Mokapot
 
 See the `Changes` file for more details.
 
