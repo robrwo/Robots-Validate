@@ -4367,6 +4367,27 @@ network=[
   "83.217.175.180/32",
 ]
 
+[eureakagpt]
+## Date: 2026-12-02
+## About: https://eurekagpt.eu/bot/
+## Network: https://eurekagpt.eu/eurekagpt-bot.json
+
+agents="EurekaGPT-Bot/"
+auth="eurekagpt.eu"
+network=[ "167.235.11.254/32" ]
+
+[eureakasearchbot]
+## Date: 2026-12-02
+## About: https://eurekagpt.eu/bot/
+## Network: https://eurekagpt.eu/eurekasearchbot.json
+
+agents=[ "EurekaSearchBot/", "EurekaSearch/" ]
+auth="eurekagpt.eu"
+network=[
+  "91.99.39.163/32",
+  "2a01:4f8:2230:155b::2/128",
+]
+
 [exasearch]
 ## About: https://crawler.exa.ai/
 

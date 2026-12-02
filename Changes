@@ -5,6 +5,7 @@ Revision history for {{ $dist->name }}:
   - Added or updated the robot rules for the following:
     - AhrefsBot (added auth)
     - Epochal-Search and Epochal-User
+    - EureakaSearch and EureakaGPT
     - HomininBot
     - HostSherlock (added auth and alternate agent names)
     - KamataBot
