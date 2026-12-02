@@ -7488,12 +7488,6 @@ network=[
   "5.102.173.64/28",
 ]
 
-[mokapot]
-agents="MokaPot"
-network=[
-  "159.195.55.60",
-]
-
 [monsidobot]
 ## Date: 2026-08-16
 ## About: http://monsido.com/bot.html
