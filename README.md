@@ -42,6 +42,8 @@ Changes for version v0.5.1 (2026-12-02)
         - LargerioBot
         - PayMeMerchantBot
         - ShapBot (added auth)
+    - Removed robot rules for the following:
+        - StyneBot
 
 See the `Changes` file for more details.
 
