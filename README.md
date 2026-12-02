@@ -34,6 +34,7 @@ Changes for version v0.5.1 (2026-12-02)
         - AhrefsBot (added auth)
         - Epochal-Search and Epochal-User
         - HomininBot
+        - HostSherlock (added auth and alternate agent names)
         - KamataBot
         - KeystoneBot and KeystoneSignals
         - LargerioBot

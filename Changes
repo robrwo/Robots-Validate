@@ -6,6 +6,7 @@ Revision history for {{ $dist->name }}:
     - AhrefsBot (added auth)
     - Epochal-Search and Epochal-User
     - HomininBot
+    - HostSherlock (added auth and alternate agent names)
     - KamataBot
     - KeystoneBot and KeystoneSignals
     - LargerioBot

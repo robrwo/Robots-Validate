@@ -4305,9 +4305,17 @@ network=[
 ## About: https://www.hostsherlock.com/bot
 
 domain=".emailsherlock.com"
+auth="www.hostsherlock.com"
 agents=[
   "EmailSherlock",
-  "HostSherlock",
+  "HostSherlock-Crawler/",
+  "HostSherlock-Redner/",
+  "HostSherlock-Imprint/",
+  "HostSherlock-Lookalike/",
+  "HostSherlock-Hsts/",
+  "HostSherlock-MtaSts/",
+  "HostSherlock-Bimi/",
+  "HostSherlock-Verify/",
 ]
 network=[
   "188.34.187.171",
