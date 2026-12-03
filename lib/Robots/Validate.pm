@@ -31,7 +31,7 @@ use experimental qw( lexical_subs signatures );
 
 use namespace::autoclean;
 
-our $VERSION = 'v0.5.2';
+our $VERSION = 'v0.5.3';
 
 =begin :prelude
 
