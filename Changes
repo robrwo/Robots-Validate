@@ -9,6 +9,7 @@ Revision history for {{ $dist->name }}:
 
   - Added or updated the robot rules for the following:
     - CysmosDirectoryBot
+    - firmscouter-crawler
     - Pandalytics
 
   - Removed robot rules for the following:
