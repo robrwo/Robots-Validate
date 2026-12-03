@@ -5,8 +5,13 @@ Revision history for {{ $dist->name }}:
   - Fixed typo in auth rule for IbouBot.
 
   [Enhancements]
+  - The `config` attribute is wiped after being used to initialise the agents.
+
   - Removed robot rules for the following:
     - StractBot
+
+  [Incompatible Changes]
+  - The `config`` attribute is renamed to `_config`. The constructor still uses `config`.
 
 v0.5.1    2026-12-02 17:36:59+00:00 Europe/London
   [Enhancements]

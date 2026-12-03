@@ -207,7 +207,7 @@ sub _build_agents($self) {
 
 =attr config
 
-This is an array reference of rule configurations.
+This is an array reference of rule configurations, meant to be set in the constructor.
 Each item is a hash reference with the following keys:
 
 =over
@@ -306,9 +306,11 @@ The string-matching algorithm used for identifying robots is based on the Aho-Co
 which uses a state-machine for identifying matches.  Adding new rules will have a negligible effect on
 performance.
 
+As of v0.5.2, this attribute is no longer accessible after the internals have been initialised.
+
 =cut
 
-has config => (
+has _config => (
     is     => 'lazy',
     isa    => ArrayRef [HashRef],
     coerce => sub($ref) {
@@ -336,6 +338,8 @@ has config => (
 
         return $ref;
     },
+    init_arg => 'config',
+    writer   => '_set_config',
     builder => sub($self) {
         return dist_file( __PACKAGE__ =~ s/::/-/gr, 'robots.toml' );
     }
@@ -980,10 +984,12 @@ sub _check_dns( $self, $name, $domain, $ip ) {
 }
 
 sub _init_validators_from_config($self) {
-    for my $rule ( $self->config->@* ) {
+    for my $rule ( $self->_config->@* ) {
         $self->_add_rule( { $rule->%* } );
     }
     $self->_set_locked(1);
+    $self->_set_config( [] );
+
 }
 
 BEGIN {
