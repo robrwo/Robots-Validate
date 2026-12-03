@@ -8,6 +8,7 @@ Revision history for {{ $dist->name }}:
   - The `config` attribute is wiped after being used to initialise the agents.
 
   - Added or updated the robot rules for the following:
+    - CysmosDirectoryBot
     - Pandalytics
 
   - Removed robot rules for the following:

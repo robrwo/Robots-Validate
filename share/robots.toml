@@ -3142,6 +3142,12 @@ network=[
   "178.128.255.20",
 ]
 
+[cysmos]
+## About: https://cysmos.bot/cysmosdirectorybot
+
+agents="CysmosDirectoryBot/"
+domain="cysmos.com"
+
 [dataforseo]
 ## About: https://dataforseo.com/dataforseo-bot
 
