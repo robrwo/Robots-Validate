@@ -7,6 +7,9 @@ Revision history for {{ $dist->name }}:
   [Enhancements]
   - The `config` attribute is wiped after being used to initialise the agents.
 
+  - Added or updated the robot rules for the following:
+    - Pandalytics
+
   - Removed robot rules for the following:
     - StractBot
 

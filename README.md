@@ -33,6 +33,8 @@ Changes for version v0.5.2 (2026-12-03)
     - Fixed typo in auth rule for IbouBot.
 - Enhancements
     - The \`config\` attribute is wiped after being used to initialise the agents.
+    - Added or updated the robot rules for the following:
+        - Pandalytics
     - Removed robot rules for the following:
         - StractBot
 - Incompatible Changes

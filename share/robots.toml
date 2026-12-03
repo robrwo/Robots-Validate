@@ -7631,6 +7631,10 @@ network=[
   "193.224.0.0/15",
 ]
 
+[pandalytics]
+agents="Pandalytics/"
+auth="domainsbot.com"
+
 [papcheckerbot]
 ## About: https://papchecker.com/bot
 
