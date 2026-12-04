@@ -3100,6 +3100,23 @@ network=[
   "157.1.136.8/30",
 ]
 
+[crawlengine]
+## Date: 2026-09-09
+## About: https://abuse.creasource.dev/abuse/
+
+agents="crawl-engine"
+domain=".creasource.dev"
+network="167.233.208.8"
+
+[crawlpolicy]
+## Date: 2026-12-04
+## About: https://crawlpolicyindex.org/bot
+
+agents="CrawlPolicyIndex"
+network=[
+  "178.128.255.20",
+]
+
 [crawlpriceindex]
 ## About: https://crawlpriceindex.com/methodology
 
@@ -3123,23 +3140,6 @@ network=[
   "116.213.20.0/22",
   "182.161.72.0/22",
   "2406:2600::/32",
-]
-
-[crawlengine]
-## Date: 2026-09-09
-## About: https://abuse.creasource.dev/abuse/
-
-agents="crawl-engine"
-domain=".creasource.dev"
-network="167.233.208.8"
-
-[crawlpolicy]
-## Date: 2026-10-13
-## About: https://crawlpolicyindex.org/bot
-
-agents="CrawlPolicyIndex"
-network=[
-  "178.128.255.20",
 ]
 
 [cysmos]
