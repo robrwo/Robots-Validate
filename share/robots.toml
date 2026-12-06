@@ -7526,6 +7526,14 @@ network=[
 agents="MorsillaBot"
 domain=".morsilla.com."
 
+[myceliumbot]
+## Date: 2026-12-06
+## About: https://evergreen-networks.com/about-this-traffic
+
+agents="MyceliumBot"
+domain=".evergreen-networks.com"
+network="50.176.214.233"
+
 [netapi]
 ## Date: 2026-11-25
 ## About: https://netapi.com/bot.html

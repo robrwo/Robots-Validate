@@ -1,6 +1,10 @@
 Revision history for {{ $dist->name }}:
 
 {{$NEXT}}
+  [Enhancements]
+  - Added or updated the robot rules for the following:
+    - MyceliumBot
+
   [Documentation]
   - Fixed typo in AI_POLICY.md.
 
