@@ -3051,8 +3051,9 @@ network=[
 
 [cloudflare-agentreadiness]
 ## About: https://web-bot-auth.chambers.cfdata.org/
+## See-Also: https://isitagentready.com
 
-agents="Cloudflare-AgentReadiness"
+agents=[ "AgentReadinessScanner", "Cloudflare-AgentReadiness" ]
 auth="web-bot-auth.chambers.cfdata.org"
 
 [clueweb]
