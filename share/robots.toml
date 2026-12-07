@@ -9255,6 +9255,12 @@ network=[
   "15.204.142.87",
 ]
 
+[stackradarbot]
+## About: https://stackradar.betrgrowth.xyz/bot
+
+agents="StackRadarBot"
+auth="stackradar.betrgrowth.xyz"
+
 [syntoradatabot]
 ## Date: 2026-09-28
 ## About: https://syntoradata.com/bot

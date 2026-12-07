@@ -27,11 +27,12 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.5.3 (2026-12-06)
+Changes for version v0.5.3 (2026-12-07)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - MyceliumBot
+        - StackRadarBot
 - Documentation
     - Fixed typo in AI\_POLICY.md.
 
