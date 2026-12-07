@@ -32,6 +32,7 @@ Changes for version v0.5.3 (2026-12-07)
 - Enhancements
     - Added or updated the robot rules for the following:
         - AgentReadinessScanner
+        - KyprosaBot
         - MapTheNetBot
         - MyceliumBot
         - StackRadarBot

@@ -7259,6 +7259,17 @@ agents="KosoBot"
 domain=[ ".koov.tech", ".koso.ai" ]
 network="174.129.148.39"
 
+[kyprosabot]
+## Date: 2026-12-07
+## About: https://crawl.kyprosa.com/
+## Network: https://crawl.kyprosa.com/ips.json
+
+agents="KyprosaBot"
+auth="crawl.kyprosa.com"
+network=[
+  "51.91.59.3",
+]
+
 [largerio]
 ## About: https://larger.io/bot
 
