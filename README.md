@@ -34,6 +34,7 @@ Changes for version v0.5.3 (2026-12-07)
         - AgentReadinessScanner
         - KyprosaBot
         - MapTheNetBot
+        - MonsidoUptime
         - MyceliumBot
         - StackRadarBot
 - Documentation

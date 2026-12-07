@@ -7526,7 +7526,7 @@ network=[
 ]
 
 [monsidobot]
-## Date: 2026-08-16
+## Date: 2026-12-07
 ## About: http://monsido.com/bot.html
 ## About: https://docs.acquia.com/web-governance/data-hosting-and-security
 
@@ -7536,6 +7536,20 @@ network=[
   "35.226.117.128",
   "130.211.65.55",
   "35.189.0.46",
+]
+
+[monsidouptime]
+## Date: 2026-12-07
+## About: +http://monsido.com/uptime.html
+## About: https://docs.acquia.com/web-governance/data-hosting-and-security
+
+agents="MonsidoUptime"
+network=[
+  "34.78.27.237",
+  "34.34.150.42",
+  "34.69.190.50",
+  "35.238.182.110",
+  "35.238.182.110",
 ]
 
 [morsillabot]

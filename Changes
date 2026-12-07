@@ -6,6 +6,7 @@ Revision history for {{ $dist->name }}:
     - AgentReadinessScanner
     - KyprosaBot
     - MapTheNetBot
+    - MonsidoUptime
     - MyceliumBot
     - StackRadarBot
 
