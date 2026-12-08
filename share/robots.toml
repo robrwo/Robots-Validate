@@ -9200,6 +9200,13 @@ agents="Shap-User"
 auth="shap-user.parallel.ai"
 network=[]
 
+[sightsitebot]
+## Date: 2026-12-08
+## About: https://sightsite.site/bot
+
+agents="SightSiteBot"
+network="139.59.184.129"
+
 [sitegraphbot]
 ## About: https://sitegraph.tech/bot
 

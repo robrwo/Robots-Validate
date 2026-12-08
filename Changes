@@ -9,6 +9,7 @@ Revision history for {{ $dist->name }}:
     - MapTheNetBot
     - MonsidoUptime
     - MyceliumBot
+    - SightSiteBot
     - StackRadarBot
     - WOXABot
 
