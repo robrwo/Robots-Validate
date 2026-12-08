@@ -10,6 +10,7 @@ Revision history for {{ $dist->name }}:
     - MonsidoUptime
     - MyceliumBot
     - StackRadarBot
+    - WOXABot
 
   [Documentation]
   - Fixed typo in AI_POLICY.md.

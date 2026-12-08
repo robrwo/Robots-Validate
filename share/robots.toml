@@ -9524,6 +9524,28 @@ network=[
 agents="WebtelemetryBot"
 domain=".webtelemetry.dev"
 
+[woxabot]
+## Date: 2026-12-08
+## About: https://woxa.com/bot
+## Network: https://woxa.com/bot-ips.json
+
+agents="WOXABot"
+domain=".woxa.com"
+network=[
+  "5.9.99.108/32",
+  "5.9.88.208/32",
+  "65.108.201.179/32",
+  "157.180.12.141/32",
+  "142.132.144.56/32",
+  "5.223.39.136/32",
+  "2a01:4f8:162:3169::/64",
+  "2a01:4f8:162:130d::/64",
+  "2a01:4f9:1a:9d82::/64",
+  "2a01:4f9:3100:3556::/64",
+  "2a01:4f8:261:1605::/64",
+  "2a01:4ff:2f0:105e::/64",
+]
+
 [wrtnbot]
 ## Date: 2026-11-25
 ## Network: https://wrtn.ai/wrtnbot.json
