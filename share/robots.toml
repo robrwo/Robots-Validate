@@ -4616,6 +4616,24 @@ network=[
   "77.42.10.240",
 ]
 
+[goldorankbot]
+## Date: 2026-12-08
+## About: https://www.monitorank.com/bot
+
+agents="GoldorankBot/"
+network=[
+  "200.234.113.175",
+  "200.234.97.173",
+  "200.234.97.7",
+  "200.234.97.184",
+  "200.234.97.254",
+  "200.234.97.166",
+  "200.234.97.20",
+  "200.234.97.32",
+  "200.234.97.231",
+  "200.234.97.99",
+]
+
 [google]
 ## Date: 2026-11-25
 ## About: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
