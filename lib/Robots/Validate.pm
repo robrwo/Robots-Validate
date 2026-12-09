@@ -24,6 +24,7 @@ use Try::Tiny;
 use Types::Common qw( ArrayRef Bool ConsumerOf Enum HashRef InstanceOf Maybe PositiveInt );
 
 # RECOMMEND PREREQ: CHI 0.40
+# RECOMMEND PREREQ: HTTP::Message::Signature v0.2.1
 # RECOMMEND PREREQ: Ref::Util::XS
 # RECOMMEND PREREQ: Type::Tiny::XS
 
