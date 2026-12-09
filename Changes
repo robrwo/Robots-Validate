@@ -12,6 +12,7 @@ Revision history for {{ $dist->name }}:
     - SightSiteBot
     - StackRadarBot
     - StackStratumBot
+    - tphotobot
     - WOXABot
 
   [Documentation]
