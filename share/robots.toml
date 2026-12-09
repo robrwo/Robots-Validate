@@ -9318,6 +9318,16 @@ network=[
 agents="StackRadarBot"
 auth="stackradar.betrgrowth.xyz"
 
+[stackstratumbot]
+## Date: 2026-12-09
+## About: https://stackstratum.com/bot/
+## Network: https://stackstratum.com/v1/bot
+## Query: .ips[]
+
+agents="StackStratumBot"
+domain=".stackstratum.com"
+network="198.244.244.69"
+
 [syntoradatabot]
 ## Date: 2026-09-28
 ## About: https://syntoradata.com/bot
