@@ -9710,3 +9710,13 @@ domain=".search.you.com"
 network=[
   "68.67.112.0/24",
 ]
+
+[zandkbot]
+## Date: 2026-12-09
+## About: https://zandktech.com/bot/
+
+agents="ZandKBot"
+network=[
+  "37.59.94.28",
+  "2001:41d0:20a:900::2cc9",
+]

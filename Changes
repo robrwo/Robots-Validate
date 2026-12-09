@@ -14,6 +14,7 @@ Revision history for {{ $dist->name }}:
     - StackStratumBot
     - tphotobot
     - WOXABot
+    - ZandKBot
 
   [Documentation]
   - Fixed typo in AI_POLICY.md.
