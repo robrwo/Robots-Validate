@@ -1005,13 +1005,15 @@ BEGIN {
 
 =head1 KNOWN ISSUES
 
-Many of these rules are not documented, but have been guessed from web traffic.
+Some of these rules are not officially documented, but domain or auth rules been guessed from web traffic.
 
-Bots that use cloud services without documenting what hosts they use are not added here.
+Decentralised crawlers such as yacybot cannot be verified.
 
-Decentralised bots such as yacybot cannot be verified.
+The networks used by some crawlers do not consistently support reverse DNS lookups, and may randomly fail.
 
-The networks used by some robots do not consistently support reverse DNS lookups, and may randomly fail.
+Many crawlers use cloud services, which are often blocked.
+For crawlers that use web-bot-auth in lieu of published lists of IP addresses,
+a workaround is to allow requests for F<robots.txt>, and then temporarily allow the remote address when the signature is verified.
 
 =head1 SECURITY CONSIDERATIONS
 

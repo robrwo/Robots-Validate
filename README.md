@@ -46,6 +46,7 @@ Changes for version v0.5.3 (2026-12-10)
         - ZandKBot
 - Documentation
     - Fixed typo in AI\_POLICY.md.
+    - Updated KNOWN ISSUES, and added a workaround for crawlers that connectfrom cloud services but use web-bot-auth.
 
 See the `Changes` file for more details.
 

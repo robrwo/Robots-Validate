@@ -20,6 +20,8 @@ Revision history for {{ $dist->name }}:
   [Documentation]
   - Fixed typo in AI_POLICY.md.
 
+  - Updated KNOWN ISSUES, and added a workaround for crawlers that connectfrom cloud services but use web-bot-auth.
+
 v0.5.2    2026-12-03 21:08:44+00:00 Europe/London
   [Bug Fixes]
   - Fixed typo in auth rule for IbouBot.
