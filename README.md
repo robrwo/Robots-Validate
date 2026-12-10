@@ -25,6 +25,18 @@ if ( my $res = $rs->validate( $env ) ) {
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
+# RECENT CHANGES
+
+Changes for version v0.5.4 (2026-12-10)
+
+- Enhancements
+    - Added or updated the robot rules for the following:
+        - Baiduspider
+
+See the `Changes` file for more details.
+
+Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
+
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:

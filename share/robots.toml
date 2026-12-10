@@ -2346,8 +2346,15 @@ domain=[
 ]
 
 [baidu]
+## About: http://www.baidu.com/search/spider.html
+## About: https://help.baidu.com/question?prod_id=99&class=476&id=2996
+## About: https://help.baidu.com/question?prod_id=99&class=476&id=3001
+
 agents="Baiduspider"
-domain=".crawl.baidu.com"
+domain=[
+  ".baidu.com",
+  ".baidu.jp",
+]
 
 [bakenbot]
 ## Date: 2026-11-06
