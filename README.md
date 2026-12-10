@@ -25,33 +25,6 @@ if ( my $res = $rs->validate( $env ) ) {
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
-# RECENT CHANGES
-
-Changes for version v0.5.3 (2026-12-10)
-
-- Enhancements
-    - Added or updated the robot rules for the following:
-        - AgentReadinessScanner
-        - firmscouter-crawler (fixed typo in rule name)
-        - GoldorankBot
-        - KyprosaBot
-        - MapTheNetBot
-        - MonsidoUptime
-        - MyceliumBot
-        - SightSiteBot
-        - StackRadarBot
-        - StackStratumBot
-        - tphotobot
-        - WOXABot
-        - ZandKBot
-- Documentation
-    - Fixed typo in AI\_POLICY.md.
-    - Updated KNOWN ISSUES, and added a workaround for crawlers that connectfrom cloud services but use web-bot-auth.
-
-See the `Changes` file for more details.
-
-Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
