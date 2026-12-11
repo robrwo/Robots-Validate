@@ -9299,8 +9299,10 @@ network=[
 ]
 
 [sogou]
+## About: https://www.sogou.com/docs/help/webmasters.htm?v=1#07
 agents="Sogou"
 domain=".crawl.sogou.com"
+auth="zhanzhang.sogou.com"
 
 [spboucherbot]
 ## Date: 2026-12-01
