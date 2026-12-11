@@ -4,6 +4,7 @@ Revision history for {{ $dist->name }}:
   [Enhancements]
   - Added or updated the robot rules for the following:
     - Baiduspider
+    - ChattinglyBot
     - Sogou web spider (added auth)
 
 v0.5.3    2026-12-10 16:48:39+00:00 Europe/London

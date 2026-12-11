@@ -3010,6 +3010,10 @@ network=[
   "9.234.97.96/28",
 ]
 
+[chattinglybot]
+agents="ChattinglyBot"
+auth="chattingly.com"
+
 [cialloso]
 ## About: https://ciallo.so/about#spider
 
