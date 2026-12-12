@@ -6,6 +6,7 @@ Revision history for {{ $dist->name }}:
     - Baiduspider
     - ChattinglyBot
     - Sogou web spider (added auth)
+    - SpairBot
 
 v0.5.3    2026-12-10 16:48:39+00:00 Europe/London
   [Enhancements]

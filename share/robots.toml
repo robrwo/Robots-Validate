@@ -9308,6 +9308,12 @@ agents="Sogou"
 domain=".crawl.sogou.com"
 auth="zhanzhang.sogou.com"
 
+[spairbot]
+## About: https://spair.ai/bot
+
+agents="SpairBot"
+auth="spair.ai"
+
 [spboucherbot]
 ## Date: 2026-12-01
 ## About: https://bot.spboucher.ai/bot
