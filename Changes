@@ -7,6 +7,7 @@ Revision history for {{ $dist->name }}:
     - CartographerBot
     - ChattinglyBot
     - MirendilBot
+    - pircrawl / stylecrawl-pilot
     - Sogou web spider (added auth)
     - SpairBot
     - webXtrendBot (added auth and network)

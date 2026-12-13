@@ -35,6 +35,7 @@ Changes for version v0.5.4 (2026-12-13)
         - CartographerBot
         - ChattinglyBot
         - MirendilBot
+        - pircrawl / stylecrawl-pilot
         - Sogou web spider (added auth)
         - SpairBot
         - webXtrendBot (added auth and network)
