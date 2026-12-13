@@ -37,6 +37,7 @@ Changes for version v0.5.4 (2026-12-13)
         - MirendilBot
         - Sogou web spider (added auth)
         - SpairBot
+        - webXtrendBot (added auth and network)
 
 See the `Changes` file for more details.
 
