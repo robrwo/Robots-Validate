@@ -2547,6 +2547,12 @@ network=[
 agents="Bytespider"
 domain=".crawl.bytedance.com"
 
+[cartographerbot]
+## About: https://cartographer.so/bot
+
+agents="CartographerBot"
+auth="cartographer.so"
+
 [ccbot]
 ## Date: 2026-11-25
 ## About: https://commoncrawl.org/ccbot

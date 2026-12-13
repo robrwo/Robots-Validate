@@ -32,6 +32,7 @@ Changes for version v0.5.4 (2026-12-13)
 - Enhancements
     - Added or updated the robot rules for the following:
         - Baiduspider
+        - CartographerBot
         - ChattinglyBot
         - MirendilBot
         - Sogou web spider (added auth)
