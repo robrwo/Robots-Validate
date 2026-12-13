@@ -27,12 +27,13 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.5.4 (2026-12-12)
+Changes for version v0.5.4 (2026-12-13)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - Baiduspider
         - ChattinglyBot
+        - MirendilBot
         - Sogou web spider (added auth)
         - SpairBot
 

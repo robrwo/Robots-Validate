@@ -7506,6 +7506,25 @@ network=[
   "157.90.179.241",
 ]
 
+[mirendilbot]
+## Date: 2026-12-13
+## About: https://crawler.mirendil.dev/bot
+## Network: https://crawler.mirendil.dev/ips.json
+
+agents="MirendilBot"
+auth="crawler.mirendil.dev"
+network=[
+  "35.208.179.253/32",
+  "35.208.214.72/32",
+  "35.209.13.83/32",
+  "35.209.41.169/32",
+  "35.209.89.12/32",
+  "35.209.107.131/32",
+  "35.209.166.210/32",
+  "35.209.192.98/32",
+]
+
+
 [mistral-user]
 ## Date: 2026-11-25
 ## About: https://docs.mistral.ai/robots
