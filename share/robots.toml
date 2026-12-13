@@ -9533,6 +9533,26 @@ network=[
   "199.16.156.0/22",
 ]
 
+[ukonisbot]
+## Date: 2026-12-13
+## About: https://ukonis.com/bot/
+## Network: https://ukonis.com/bot/ips.json
+
+agents="UkonisBot"
+network=[
+  "92.113.148.46",
+]
+
+[ukonisimageproxy]
+## Date: 2026-12-13
+## About: https://ukonis.com/bot/
+## Network: https://ukonis.com/bot/image-proxy-ips.json
+
+agents="UkonisImageProxy"
+network=[
+  "78.47.195.23",
+]
+
 [umaibot]
 ## About: https://umai.entelijan.com/methodology
 
