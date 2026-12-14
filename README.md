@@ -39,33 +39,6 @@ If a rule has a domain, then the IP address will be checked with DNS.
 Finally, the signature will be checked if there is one.
 (This is redundant but will be useful for cached signature-agents in the future.)
 
-# RECENT CHANGES
-
-Changes for version v0.6.0 (2026-12-14)
-
-- Enhancements
-    - Use the Signature-Agent header to identify bots before the User-Agent header, GH#12.
-    - Added or updated the robot rules for the following:
-        - Baiduspider (add domain)
-        - CartographerBot
-        - ChatGPT / ChatGPT-User (added auth)
-        - ChattinglyBot
-        - MirendilBot
-        - pircrawl / stylecrawl-pilot
-        - Sogou web spider (added auth)
-        - SpairBot
-        - UkonisBot and UkonisImageProxy
-        - webXtrendBot (added auth and network)
-        - wwwdata-bot
-- Documentation
-    - Described how validation works.
-- Toolchain
-    - Updated recommended version of Module::Load.
-
-See the `Changes` file for more details.
-
-Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:

@@ -33,7 +33,7 @@ use experimental qw( lexical_subs signatures );
 
 use namespace::autoclean;
 
-our $VERSION = 'v0.6.0';
+our $VERSION = 'v0.6.1';
 
 =begin :prelude
 
