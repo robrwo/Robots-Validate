@@ -41,6 +41,8 @@ Changes for version v0.5.4 (2026-12-14)
         - UkonisBot and UkonisImageProxy
         - webXtrendBot (added auth and network)
         - wwwdata-bot
+- Toolchain
+    - Updated recommended version of Module::Load.
 
 See the `Changes` file for more details.
 
