@@ -9492,39 +9492,6 @@ network=[
   "199.47.82.0/28",
 ]
 
-[webxtrendbot]
-## Date: 2026-12-13
-## About: https://webxtrend.com/crawler
-## Network: https://webxtrend.com/webxtrendbot.json
-
-agents="webXtrendBot"
-domain=".webxtrend.com"
-auth="webxtrend.com"
-network=[
-  "46.228.199.158/32",
-  "62.141.44.236/32",
-  "109.199.118.129/32",
-  "157.173.122.176/32",
-  "217.160.202.182/32",
-  "31.70.172.251/32",
-  "2001:4ba0:cafe:b2c::1/128",
-  "2001:4ba0:cafe:c13::1/128",
-  "2a02:2479:2:7000::1/128",
-  "2a02:c206:3015:63::1/128",
-  "2a02:c206:3015:2326::1/128",
-  "2a02:2479:121:9b00::1/128",
-]
-
-[wikimedia]
-## About: https://wikitech.wikimedia.org/wiki/Citoid
-
-domain=".wikimedia.org"
-network="208.80.152.0/22"
-agents=[
-  "Citoid",
-  "ZoteroTranslationServer",
-]
-
 [twitter]
 agents="Twitterbot"
 domain=".twttr.com"
@@ -9661,6 +9628,39 @@ network=[
 
 agents="WebtelemetryBot"
 domain=".webtelemetry.dev"
+
+[webxtrendbot]
+## Date: 2026-12-13
+## About: https://webxtrend.com/crawler
+## Network: https://webxtrend.com/webxtrendbot.json
+
+agents="webXtrendBot"
+domain=".webxtrend.com"
+auth="webxtrend.com"
+network=[
+  "46.228.199.158/32",
+  "62.141.44.236/32",
+  "109.199.118.129/32",
+  "157.173.122.176/32",
+  "217.160.202.182/32",
+  "31.70.172.251/32",
+  "2001:4ba0:cafe:b2c::1/128",
+  "2001:4ba0:cafe:c13::1/128",
+  "2a02:2479:2:7000::1/128",
+  "2a02:c206:3015:63::1/128",
+  "2a02:c206:3015:2326::1/128",
+  "2a02:2479:121:9b00::1/128",
+]
+
+[wikimedia]
+## About: https://wikitech.wikimedia.org/wiki/Citoid
+
+domain=".wikimedia.org"
+network="208.80.152.0/22"
+agents=[
+  "Citoid",
+  "ZoteroTranslationServer",
+]
 
 [woxabot]
 ## Date: 2026-12-08
