@@ -30,6 +30,7 @@ This module allows one to validate a robot user-agent string against the IP addr
 Changes for version v0.5.4 (2026-12-14)
 
 - Enhancements
+    - Use the Signature-Agent header to identify bots before the User-Agent header, GH#12.
     - Added or updated the robot rules for the following:
         - Baiduspider (add domain)
         - CartographerBot
@@ -66,6 +67,7 @@ This module lists the following modules as runtime dependencies:
 - [PerlX::Maybe](https://metacpan.org/pod/PerlX%3A%3AMaybe)
 - [Ref::Util](https://metacpan.org/pod/Ref%3A%3AUtil)
 - [Scalar::Util](https://metacpan.org/pod/Scalar%3A%3AUtil) version 1.18 or later
+- [String::Util](https://metacpan.org/pod/String%3A%3AUtil)
 - [Sub::Util](https://metacpan.org/pod/Sub%3A%3AUtil) version 1.40 or later
 - [TOML::Tiny](https://metacpan.org/pod/TOML%3A%3ATiny) version 0.20 or later
 - [Try::Tiny](https://metacpan.org/pod/Try%3A%3ATiny)

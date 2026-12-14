@@ -14,6 +14,7 @@ requires "Net::IP::LPM" => "0";
 requires "PerlX::Maybe" => "0";
 requires "Ref::Util" => "0";
 requires "Scalar::Util" => "1.18";
+requires "String::Util" => "0";
 requires "Sub::Util" => "1.40";
 requires "TOML::Tiny" => "0.20";
 requires "Try::Tiny" => "0";
