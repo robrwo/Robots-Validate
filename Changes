@@ -5,6 +5,7 @@ Revision history for {{ $dist->name }}:
   - Added or updated the robot rules for the following:
     - Baiduspider (add domain)
     - CartographerBot
+    - ChatGPT / ChatGPT-User (added auth)
     - ChattinglyBot
     - MirendilBot
     - pircrawl / stylecrawl-pilot

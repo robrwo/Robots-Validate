@@ -33,6 +33,7 @@ Changes for version v0.5.4 (2026-12-14)
     - Added or updated the robot rules for the following:
         - Baiduspider (add domain)
         - CartographerBot
+        - ChatGPT / ChatGPT-User (added auth)
         - ChattinglyBot
         - MirendilBot
         - pircrawl / stylecrawl-pilot

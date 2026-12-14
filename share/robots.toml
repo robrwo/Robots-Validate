@@ -2619,6 +2619,7 @@ network=[
 ## Network: https://openai.com/gptbot.json
 
 agents="GPTBot"
+auth="chatgpt.com"
 network=[
   "132.196.86.0/24",
   "172.182.202.0/25",
@@ -2646,6 +2647,7 @@ network=[
 ## Network: https://openai.com/chatgpt-user.json
 
 agents="ChatGPT-User"
+auth="chatgpt.com"
 network=[
   "104.208.184.192/28",
   "104.210.139.192/28",
