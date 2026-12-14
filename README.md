@@ -27,7 +27,7 @@ This module allows one to validate a robot user-agent string against the IP addr
 
 # RECENT CHANGES
 
-Changes for version v0.5.4 (2026-12-14)
+Changes for version v0.6.0 (2026-12-14)
 
 - Enhancements
     - Use the Signature-Agent header to identify bots before the User-Agent header, GH#12.
