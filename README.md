@@ -25,6 +25,20 @@ if ( my $res = $rs->validate( $env ) ) {
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
+Validation works as follows:
+
+If the request has a Signature-Agent header, and the agent is specified in the ["config"](#config),  then it will check the signature.
+
+Otherwise, the User-Agent will be checked for matching strings, and corresponding rules will be checked
+as per the ["validation\_mode"](#validation_mode).
+
+If a rule has network addresses, they the IP address be checked first.
+
+If a rule has a domain, then the IP address will be checked with DNS.
+
+Finally, the signature will be checked if there is one.
+(This is redundant but will be useful for cached signature-agents in the future.)
+
 # RECENT CHANGES
 
 Changes for version v0.6.0 (2026-12-14)
@@ -43,6 +57,8 @@ Changes for version v0.6.0 (2026-12-14)
         - UkonisBot and UkonisImageProxy
         - webXtrendBot (added auth and network)
         - wwwdata-bot
+- Documentation
+    - Described how validation works.
 - Toolchain
     - Updated recommended version of Module::Load.
 

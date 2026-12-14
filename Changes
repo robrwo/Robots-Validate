@@ -17,6 +17,9 @@ Revision history for {{ $dist->name }}:
     - webXtrendBot (added auth and network)
     - wwwdata-bot
 
+  [Documentation]
+    - Described how validation works.
+
   [Toolchain]
     - Updated recommended version of Module::Load.
 

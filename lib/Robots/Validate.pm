@@ -62,6 +62,20 @@ our $VERSION = 'v0.6.0';
 
 This module allows one to validate a robot user-agent string against the IP addresses or web-bot-auth signature.
 
+Validation works as follows:
+
+If the request has a Signature-Agent header, and the agent is specified in the L</config>,  then it will check the signature.
+
+Otherwise, the User-Agent will be checked for matching strings, and corresponding rules will be checked
+as per the L</validation_mode>.
+
+If a rule has network addresses, they the IP address be checked first.
+
+If a rule has a domain, then the IP address will be checked with DNS.
+
+Finally, the signature will be checked if there is one.
+(This is redundant but will be useful for cached signature-agents in the future.)
+
 =head1 UPGRADING
 
 Since v0.5.0, Robots::Validate supports web-bot-auth, which requires a user agent to retrieve public keys.
