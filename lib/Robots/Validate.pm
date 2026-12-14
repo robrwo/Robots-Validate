@@ -835,8 +835,9 @@ sub _add_rule( $self, $rule ) {
        if (my $auth = $rule->{auth}) {
 
            my $fn = sub( $, $opts ) { $self->_check_signature( $name, $auth, $opts ) };
-           push @fns, set_subname "_check_signature_${name}", $fn;
-           $self->_signers->{$auth} = $fn;
+           $self->_signers->{$auth} = set_subname "_check_signature_${name}", $fn;
+
+           push @fns, $self->_signers->{$auth};
        }
 
     }
