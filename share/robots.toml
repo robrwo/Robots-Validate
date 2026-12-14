@@ -9771,6 +9771,16 @@ domain=[
   ".yandex.net",
 ]
 
+[yessle]
+## Date: 2026-12-14
+## About: https://yessle.com/bot
+## Network: https://yessle.com/bot/ips.json
+
+agents="YessleBot"
+network=[
+  "158.101.192.87/32",
+]
+
 [yeti]
 ## Date: 2026-11-25
 ## About: https://help.naver.com/service/5626/contents/8026?lang=ko&osType=COMMONOS
