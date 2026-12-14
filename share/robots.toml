@@ -9693,6 +9693,17 @@ network=[
   "3.34.59.0/24",
 ]
 
+[wwwdatabot]
+## Date: 2026-12-14
+## About: https://wwwdata.co/bot/
+## Network: https://wwwdata.co/wwwdata-bot-ip-ranges.json
+
+agents="wwwdata-bot"
+domain=".wwwdata.co"
+network=[
+  "51.159.13.200/32",
+]
+
 [yahoo]
 ## About: http://help.yahoo.com/help/us/ysearch/slurp
 
