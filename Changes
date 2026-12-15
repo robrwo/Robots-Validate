@@ -7,6 +7,9 @@ Revision history for {{ $dist->name }}:
     - PexelsBot
     - YessleBot
 
+  [Documentation]
+  - Added SBOM.
+
 v0.6.0    2026-12-14 18:02:56+00:00 Europe/London
   [Enhancements]
   - Use the Signature-Agent header to identify bots before the User-Agent header, GH#12.

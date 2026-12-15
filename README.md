@@ -48,6 +48,8 @@ Changes for version v0.6.1 (2026-12-15)
         - Channel3Bot
         - PexelsBot
         - YessleBot
+- Documentation
+    - Added SBOM.
 
 See the `Changes` file for more details.
 
