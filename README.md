@@ -41,10 +41,11 @@ Finally, the signature will be checked if there is one.
 
 # RECENT CHANGES
 
-Changes for version v0.6.1 (2026-12-14)
+Changes for version v0.6.1 (2026-12-15)
 
 - Enhancements
     - Added or updated the robot rules for the following:
+        - PexelsBot
         - YessleBot
 
 See the `Changes` file for more details.

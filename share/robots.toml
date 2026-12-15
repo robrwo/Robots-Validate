@@ -7854,6 +7854,12 @@ network=[
 agents="PetalBot"
 domain=".petalsearch.com"
 
+[pexelsbot]
+## About: https://pexels.de/bot
+
+agents="PexelsBot"
+auth="pexels.de"
+
 [pinterest]
 ## Date: 2026-08-14
 ## About: https://help.pinterest.com/en-gb/business/article/pinterestbot

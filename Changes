@@ -3,6 +3,7 @@ Revision history for {{ $dist->name }}:
 {{$NEXT}}
   [Enhancements]
   - Added or updated the robot rules for the following:
+    - PexelsBot
     - YessleBot
 
 v0.6.0    2026-12-14 18:02:56+00:00 Europe/London
