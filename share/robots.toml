@@ -2613,6 +2613,12 @@ network=[
   "64.62.202.64/27",
 ]
 
+[channel3bot]
+## About: https://channel3.ai/channel3bot
+
+agents="Channel3"
+domain=".trychannel3.com"
+
 [chatgpt]
 ## Date: 2026-11-25
 ## About: https://developers.openai.com/api/docs/bots

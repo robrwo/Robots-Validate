@@ -45,6 +45,7 @@ Changes for version v0.6.1 (2026-12-15)
 
 - Enhancements
     - Added or updated the robot rules for the following:
+        - Channel3Bot
         - PexelsBot
         - YessleBot
 
