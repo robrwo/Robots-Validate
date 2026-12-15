@@ -9420,6 +9420,12 @@ agents="StackStratumBot"
 domain=".stackstratum.com"
 network="198.244.244.69"
 
+[surfingdogbot]
+## About: https://network.surfingdog.ai/bot
+
+agents="SurfingDogBot"
+auth="network.surfingdog.ai"
+
 [syntoradatabot]
 ## Date: 2026-09-28
 ## About: https://syntoradata.com/bot

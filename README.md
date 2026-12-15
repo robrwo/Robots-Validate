@@ -47,6 +47,7 @@ Changes for version v0.6.1 (2026-12-15)
     - Added or updated the robot rules for the following:
         - Channel3Bot
         - PexelsBot
+        - SurfingDogBot
         - YessleBot
 - Documentation
     - Added SBOM.
