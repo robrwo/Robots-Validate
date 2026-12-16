@@ -41,11 +41,12 @@ Finally, the signature will be checked if there is one.
 
 # RECENT CHANGES
 
-Changes for version v0.6.1 (2026-12-15)
+Changes for version v0.6.1 (2026-12-16)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - Channel3Bot
+        - IlaroSiteCheck and IlaroMarketScanBot
         - PexelsBot
         - SurfingDogBot
         - YessleBot

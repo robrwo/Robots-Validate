@@ -7054,6 +7054,20 @@ network=[
   "2600:1f18:fde:7200::/56",
 ]
 
+[ilarobot]
+## |Date: 2026-12-16
+## ABout: https://about.ilaro.io/bots/
+
+agents=[
+  "IlaroAuditBot",
+  "IlaroSiteCheck",
+  "IlaroMarketScanBot",
+]
+network=[
+  "51.83.141.103/32",
+]
+auth="api.ilaro.io"
+
 [imagesiftbot]
 agents="ImagesiftBot"
 network=[
