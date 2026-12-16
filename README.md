@@ -50,6 +50,8 @@ Changes for version v0.6.1 (2026-12-16)
         - PexelsBot
         - SurfingDogBot
         - YessleBot
+- Security
+    - Updated recommended version of HTTP::Message::Signature.
 - Documentation
     - Added SBOM.
     - Added x\_security\_contact to the distribution metadata.

@@ -9,6 +9,9 @@ Revision history for {{ $dist->name }}:
     - SurfingDogBot
     - YessleBot
 
+  [Security]
+    - Updated recommended version of HTTP::Message::Signature.
+
   [Documentation]
   - Added SBOM.
 
