@@ -58,6 +58,7 @@ Changes for version v0.6.1 (2026-12-16)
     - Corrected Changelog.
 - Tests
     - Disabled the META.yml author tests, since they can only test up to version 1.4 of the spec.
+    - Updated the file portability tests to allow the SBOM.
 
 See the `Changes` file for more details.
 
