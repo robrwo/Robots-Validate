@@ -52,6 +52,7 @@ Changes for version v0.6.1 (2026-12-16)
         - YessleBot
 - Documentation
     - Added SBOM.
+    - Added x\_security\_contact to the distribution metadata.
 
 See the `Changes` file for more details.
 
