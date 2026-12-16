@@ -56,6 +56,8 @@ Changes for version v0.6.1 (2026-12-16)
     - Added SBOM.
     - Added x\_security\_contact to the distribution metadata.
     - Corrected Changelog.
+- Tests
+    - Disabled the META.yml author tests, since they can only test up to version 1.4 of the spec.
 
 See the `Changes` file for more details.
 
