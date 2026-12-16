@@ -53,6 +53,7 @@ Changes for version v0.6.1 (2026-12-16)
 - Documentation
     - Added SBOM.
     - Added x\_security\_contact to the distribution metadata.
+    - Corrected Changelog.
 
 See the `Changes` file for more details.
 
