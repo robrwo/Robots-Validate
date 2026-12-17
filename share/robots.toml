@@ -7945,6 +7945,19 @@ network=[
 agents="PlytikBot"
 domain=".plytik.com"
 
+[postelix]
+## Date: 2026-12-17
+## About: https://www.postelix.com/bot
+## Network: https://www.postelix.com/postelixbot-ips.json
+
+agents=[ "PostelixBot", "PostelixFetcher", "PostelixFeeds" ]
+network=[
+  "209.71.114.177/32",
+  "2a09:8280:e612:1:0:1f1:7444:0/128",
+  "209.71.73.218/32",
+  "2a09:8280:e610:1:0:1f1:7444:0/128",
+]
+
 [poweredbybot]
 ## Date: 2026-09-16
 ## About: https://poweredby.keywordseverywhere.com/bot
