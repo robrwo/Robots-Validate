@@ -7196,6 +7196,12 @@ auth="app.intutiv.ai"
 agents="IonCrawl"
 domain=".1and1.org"
 
+[irisbot]
+## About: https://irisseek.com/bot
+
+agents="IrisBot"
+domain=".irisseek.com"
+
 [isonsearchbot]
 ## Date: 2026-11-25
 ## About: https://search.isonai.com/bot
