@@ -2243,6 +2243,12 @@ network=[
   "98.87.95.44",
 ]
 
+[amphion]
+## About: https://probelab.io/abuse/
+
+agents="amphion"
+domain=".probelab.io"
+
 [apocsys]
 ## See-Also: https://apcosys.net
 
