@@ -50,6 +50,8 @@ Changes for version v0.6.2 (2026-12-21)
         - PostelixBot
         - PoweredByBot (updated network)
         - WebDecoyBot
+- Tests
+    - Disabled author Kwalitee test, as they are no longer working.
 
 See the `Changes` file for more details.
 
