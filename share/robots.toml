@@ -9517,12 +9517,6 @@ auth="techleads.fyi"
 agents="TelegramBot"
 domain=".telegram.org"
 
-[tphotobot]
-## About: https://crawler.estidraft.com/bot
-
-agents="tphotobot"
-domain=".crawler.estidraft.com"
-
 [threadsearch]
 ## About: https://threadsearch.app/crawler
 
@@ -9537,6 +9531,12 @@ agents="TinEye"
 network=[
   "184.149.21.115",
 ]
+
+[tphotobot]
+## About: https://crawler.estidraft.com/bot
+
+agents="tphotobot"
+domain=".crawler.estidraft.com"
 
 [turnitin]
 ## Date: 2026-10-17
