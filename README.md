@@ -47,6 +47,7 @@ Changes for version v0.6.2 (2026-12-21)
     - Added or updated the robot rules for the following:
         - amphion
         - CrolBot
+        - Jambot
         - IrisBot
         - PostelixBot
         - PoweredByBot (updated network)

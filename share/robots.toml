@@ -7236,6 +7236,17 @@ network=[
   "66.96.228.183/32",
 ]
 
+[jambot]
+## Date: 2026-12-21
+## About: https://jambot.com/webmaster.html
+## Host crawler.jambot.com does not resolve via reverse DNS
+
+agents="Jambot"
+domain=".jambot.com"
+network=[
+  "99.76.146.125"
+]
+
 [justsearchuk]
 ## Date: 2026-09-16
 ## About: https://justsearchuk.co.uk/bot.html
