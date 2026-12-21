@@ -9674,6 +9674,12 @@ network=[
   "195.113.132.0/23",
 ]
 
+[webdecoybot]
+## About: https://bot.webdecoy.com/
+
+agents="WebDecoyBot"
+auth="bot.webdecoy.com"
+
 [webmcpindex]
 ## About: https://webmcpshield.com/bot
 
