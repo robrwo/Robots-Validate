@@ -9517,6 +9517,12 @@ auth="techleads.fyi"
 agents="TelegramBot"
 domain=".telegram.org"
 
+[thirtydash]
+## About: https://thirtydash.app/bot
+
+agents="ThirtyDash"
+auth="my.thirtydash.app"
+
 [threadsearch]
 ## About: https://threadsearch.app/crawler
 
