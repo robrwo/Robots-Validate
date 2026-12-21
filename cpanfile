@@ -96,7 +96,6 @@ on 'develop' => sub {
   requires "Test::EOL" => "0";
   requires "Test::File::ShareDir" => "0";
   requires "Test::Fixme" => "0";
-  requires "Test::Kwalitee" => "1.21";
   requires "Test::MinimumVersion" => "0";
   requires "Test::MixedScripts" => "v0.3.0";
   requires "Test::Mojibake" => "0";
