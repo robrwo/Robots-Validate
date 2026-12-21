@@ -7965,17 +7965,15 @@ network=[
 ]
 
 [poweredbybot]
-## Date: 2026-09-16
+## Date: 2026-12-21
 ## About: https://poweredby.keywordseverywhere.com/bot
 
 agents="PoweredByBot"
 domain=".poweredby.keywordseverywhere.com"
 network=[
-  "50.116.52.253",
-  "173.255.228.181",
-  "173.255.228.202",
-  "172.104.20.70",
-  "72.235.150.244",
+  "172.238.207.187",
+  "172.238.207.156",
+  "172.235.150.244",
 ]
 
 [puritybot]

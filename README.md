@@ -48,6 +48,7 @@ Changes for version v0.6.2 (2026-12-21)
         - amphion
         - IrisBot
         - PostelixBot
+        - PoweredByBot (updated network)
         - WebDecoyBot
 
 See the `Changes` file for more details.
