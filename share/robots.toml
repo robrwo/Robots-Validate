@@ -2395,6 +2395,12 @@ network=[
   "154.54.249.0/24",
 ]
 
+[behavixbot]
+## About: https://behavix.io/bot
+
+agents="BehavixBot"
+auth="behavix.io"
+
 [bertinabot]
 ## Date: 2026-10-20
 ## About: https://search.bertina.ir/bot
