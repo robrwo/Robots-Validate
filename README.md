@@ -58,8 +58,6 @@ Changes for version v0.6.2 (2026-12-22)
         - Reteimprese
         - ThirtyDash
         - WebDecoyBot
-- Tests
-    - Disabled author Kwalitee test, as they are no longer working.
 
 See the `Changes` file for more details.
 

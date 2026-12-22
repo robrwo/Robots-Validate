@@ -17,9 +17,6 @@ Revision history for {{ $dist->name }}:
     - ThirtyDash
     - WebDecoyBot
 
-  [Tests]
-    - Disabled author Kwalitee test, as they are no longer working.
-
 v0.6.1    2026-12-16 18:36:59+00:00 Europe/London
   [Enhancements]
   - Added or updated the robot rules for the following:
