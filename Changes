@@ -12,6 +12,7 @@ Revision history for {{ $dist->name }}:
     - PostelixBot
     - PoweredByBot (updated network)
     - PromoPilotBot
+    - Reteimprese
     - ThirtyDash
     - WebDecoyBot
 

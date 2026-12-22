@@ -8058,6 +8058,23 @@ network=[
   "194.187.171.0/24",
 ]
 
+[retimpresse]
+## Date: 2026-12-22
+## About: https://www.reteimprese.it/bot
+
+agents="Reteimprese"
+domain=[
+  ".reteimprese.net",
+  ".reteimprese.it",
+]
+network=[
+  "94.23.162.209",
+  "5.196.117.196",
+  "5.196.117.197",
+  "5.196.117.198",
+  "5.196.117.199",
+]
+
 [ricciutibot]
 ## Date: 2026-10-29
 ## About: https://search.caioricciuti.com/bot

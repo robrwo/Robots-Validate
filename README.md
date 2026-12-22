@@ -54,6 +54,7 @@ Changes for version v0.6.2 (2026-12-22)
         - PostelixBot
         - PoweredByBot (updated network)
         - PromoPilotBot
+        - Reteimprese
         - ThirtyDash
         - WebDecoyBot
 - Tests
