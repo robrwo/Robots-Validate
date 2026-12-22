@@ -1,6 +1,8 @@
 Revision history for {{ $dist->name }}:
 
 {{$NEXT}}
+
+v0.6.2    2026-12-22 10:44:03+00:00 Europe/London
   [Enhancements]
   - Added or updated the robot rules for the following:
     - amphion
