@@ -8007,6 +8007,12 @@ network=[
   "172.235.150.244",
 ]
 
+[promopilotbot]
+## About: https://promopilot.link/en/public/bot.php
+
+agents="PromoPilotBot"
+domain=".promopilot.link"
+
 [puritybot]
 ## Date: 2026-10-29
 ## About: https://puri.li/bot
