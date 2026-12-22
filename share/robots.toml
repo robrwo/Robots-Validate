@@ -7359,6 +7359,20 @@ agents="KosoBot"
 domain=[ ".koov.tech", ".koso.ai" ]
 network="174.129.148.39"
 
+[kweluxbot]
+## Date: 2026-12-22
+## About: https://kwelux.com/bot
+
+agents="KweluxBot/"
+domain=".kwelux.com"
+network=[
+  "103.195.102.75",
+  "104.128.74.7",
+  "104.128.74.9",
+  "104.128.74.10",
+  "104.128.74.12",
+]
+
 [kyprosabot]
 ## Date: 2026-12-07
 ## About: https://crawl.kyprosa.com/

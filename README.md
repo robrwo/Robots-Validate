@@ -50,6 +50,7 @@ Changes for version v0.6.2 (2026-12-22)
         - CrolBot
         - Jambot
         - IrisBot
+        - KweluxBot
         - PostelixBot
         - PoweredByBot (updated network)
         - PromoPilotBot
