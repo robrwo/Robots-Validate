@@ -2559,6 +2559,12 @@ network=[
 agents="Bytespider"
 domain=".crawl.bytedance.com"
 
+[carpathianbot]
+## About: https://search.carpathian.ai/bot
+
+agents="CarpathianBot"
+auth="search.carpathian.ai"
+
 [cartographerbot]
 ## About: https://cartographer.so/bot
 
