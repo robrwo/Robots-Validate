@@ -9521,6 +9521,12 @@ network=[
   "15.204.142.87",
 ]
 
+[speysbot]
+## About: https://speys.app/bot
+
+agents="SpeysBot"
+auth="speys.app"
+
 [stackradarbot]
 ## About: https://stackradar.betrgrowth.xyz/bot
 
