@@ -6990,6 +6990,12 @@ network=[
 agents="ev-crawler"
 domain=".headline.com"
 
+[hirescootbot]
+## About: https://hirescoot.com/bot
+
+agents="HirescootBot"
+auth="hirescoot.com"
+
 [homininbot]
 ## About: https://hominin.com/bot
 

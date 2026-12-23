@@ -45,6 +45,7 @@ Changes for version v0.6.3 (2026-12-23)
 
 - Enhancements
     - Added or updated the robot rules for the following:
+        - HirescootBot
         - Parsebot
         - SpeysBot
 
