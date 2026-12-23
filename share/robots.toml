@@ -7854,7 +7854,7 @@ agents=[ "PAPCheckerBot/", "poppy-validator/" ]
 auth="papchecker.com"
 
 [parsebot]
-## https://parseapi.com/.well-known/http-message-signatures-directory
+## About: https://parseapi.com/bot#verify
 
 agents="Parsebot"
 auth="parseapi.com"
