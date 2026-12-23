@@ -7853,6 +7853,12 @@ network=[
 agents=[ "PAPCheckerBot/", "poppy-validator/" ]
 auth="papchecker.com"
 
+[parsebot]
+## https://parseapi.com/.well-known/http-message-signatures-directory
+
+agents="Parsebot"
+auth="parseapi.com"
+
 [partnex]
 ## About: https://getpartnex.com/bot
 
