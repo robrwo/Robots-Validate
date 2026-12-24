@@ -9555,6 +9555,12 @@ network="198.244.244.69"
 agents="SurfingDogBot"
 auth="network.surfingdog.ai"
 
+[synorabot]
+## About: https://search.synapto.com.br/crawler/
+
+agents="SynoraBot"
+domain=".synapto.com.br"
+
 [syntoradatabot]
 ## Date: 2026-09-28
 ## About: https://syntoradata.com/bot

@@ -41,13 +41,14 @@ Finally, the signature will be checked if there is one.
 
 # RECENT CHANGES
 
-Changes for version v0.6.3 (2026-12-23)
+Changes for version v0.6.3 (2026-12-24)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - HirescootBot
         - Parsebot
         - SpeysBot
+        - SynoraBot
 
 See the `Changes` file for more details.
 
