@@ -9615,6 +9615,12 @@ auth="techleads.fyi"
 agents="TelegramBot"
 domain=".telegram.org"
 
+[termscheckresearchbot]
+## About: https://olivenhain.dev/bot
+
+agents="TermsCheckResearchBot"
+auth="olivenhain.dev"
+
 [thirtydash]
 ## About: https://thirtydash.app/bot
 
