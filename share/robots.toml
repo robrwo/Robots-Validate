@@ -9773,6 +9773,12 @@ domain=[
   ".vuhuv.net",
 ]
 
+[wayrungbot]
+## About: https://wayrung.com/bot
+
+agents="WayrungBot"
+auth="wayrung.com"
+
 [webarchiv-cz]
 ## About: http://webarchiv.cz/kontakty
 
