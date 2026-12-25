@@ -45,6 +45,7 @@ Changes for version v0.6.4 (2026-12-25)
 
 - Enhancements
     - Added or updated the robot rules for the following:
+        - SitemappedBot
         - WayrungBot
 
 See the `Changes` file for more details.

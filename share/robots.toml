@@ -9475,6 +9475,16 @@ network=[
   "52.199.41.160",
 ]
 
+[sitemappedbot]
+## Date: 2026-12-25
+## About: https://sitemapped.app/bot
+
+agents="SitemappedBot"
+domain=".sitemapped.app"
+network=[
+  "51.11.108.35",
+]
+
 [socialcontext]
 ## About: https://socialcontext.ai/
 
