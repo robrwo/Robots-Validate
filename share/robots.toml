@@ -10096,3 +10096,9 @@ network=[
   "37.59.94.28",
   "2001:41d0:20a:900::2cc9",
 ]
+
+[zuviabot]
+## About: https://redmarshdigital.co.uk/bot
+
+agents="ZuviaBot"
+domain=".redmarshdigital.co.uk"
