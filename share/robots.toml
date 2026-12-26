@@ -7271,6 +7271,17 @@ network=[
 agents="JobsGlitchBot"
 auth="jobsglitch.com"
 
+[jobroutebot]
+## Date: 2026-12-26
+## About: https://jobroute.io/about-bot
+
+agents="JobrouteBot"
+auth="jobroute.io"
+network=[
+  "138.201.59.162",
+  "2a01:4f8:172:14ae::2",
+]
+
 [justsearchuk]
 ## Date: 2026-09-16
 ## About: https://justsearchuk.co.uk/bot.html
