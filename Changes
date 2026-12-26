@@ -4,6 +4,7 @@ Revision history for {{ $dist->name }}:
   [Enhancements]
   - Added or updated the robot rules for the following:
     - SitemappedBot
+    - TruthSignal
     - WayrungBot
 
 v0.6.3    2026-12-24 20:15:29+00:00 Europe/London

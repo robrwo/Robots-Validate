@@ -9658,6 +9658,12 @@ network=[
 agents="tphotobot"
 domain=".crawler.estidraft.com"
 
+[truthsignalbot]
+## About: https://truthsignal.com/bot
+
+agents="TruthSignal"
+auth="truthsignal.com"
+
 [turnitin]
 ## Date: 2026-10-17
 ## About: https://www.turnitin.com/robot/crawlerinfo.html

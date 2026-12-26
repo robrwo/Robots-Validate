@@ -41,11 +41,12 @@ Finally, the signature will be checked if there is one.
 
 # RECENT CHANGES
 
-Changes for version v0.6.4 (2026-12-25)
+Changes for version v0.6.4 (2026-12-26)
 
 - Enhancements
     - Added or updated the robot rules for the following:
         - SitemappedBot
+        - TruthSignal
         - WayrungBot
 
 See the `Changes` file for more details.
