@@ -6964,6 +6964,18 @@ network=[
   "34.171.183.27/32"
 ]
 
+[halobot]
+## Date: 2026-12-26
+## About: https://www.haloscan.com/en/crawler-haloscan
+## Network: https://www.haloscan.com/halobot.json
+
+agents="HaloBot"
+domain=".haloscan.com"
+network=[
+  "54.36.150.170/32",
+  "51.68.102.162/32",
+]
+
 [harambis]
 ## Date: 2026-10-15
 ## About: https://harambis.com/bot
