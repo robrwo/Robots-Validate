@@ -7265,6 +7265,12 @@ network=[
   "99.76.146.125"
 ]
 
+[jobsglitchbot]
+## About: https://jobsglitch.com/bot
+
+agents="JobsGlitchBot"
+auth="jobsglitch.com"
+
 [justsearchuk]
 ## Date: 2026-09-16
 ## About: https://justsearchuk.co.uk/bot.html
