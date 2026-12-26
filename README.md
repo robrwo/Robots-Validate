@@ -49,6 +49,7 @@ Changes for version v0.6.4 (2026-12-26)
         - HaloBot
         - JobsGlitchBot
         - JobrouteBot
+        - MapIndexBot
         - SitemappedBot
         - TruthSignal
         - WayrungBot

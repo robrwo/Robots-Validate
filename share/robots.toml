@@ -7577,6 +7577,16 @@ network=[
 agents="Mail.RU_Bot"
 domain=".mail.ru"
 
+[mapindexbot]
+## Date: 2026-12-26
+## About: https://mapindex.org/bot
+
+agents="MapIndexBot"
+network=[
+  "59.195.87.229",
+  "2a03:4000:63:1d57:6858:e0ff:fea6:79b9",
+]
+
 [mapthenetbot]
 ## About: https://www.mapthenet.org/bot
 

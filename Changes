@@ -7,6 +7,7 @@ Revision history for {{ $dist->name }}:
     - HaloBot
     - JobsGlitchBot
     - JobrouteBot
+    - MapIndexBot
     - SitemappedBot
     - TruthSignal
     - WayrungBot
