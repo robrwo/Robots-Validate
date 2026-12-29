@@ -10097,6 +10097,17 @@ network=[
   "2001:41d0:20a:900::2cc9",
 ]
 
+[zeprabot]
+## Date: 2026-12-29
+## About: https://ketivee.com/bot
+## Network: https://ketivee.com/crawler-ips.json
+
+agents="ZepraBot"
+domain=".bot.ketivee.com"
+network=[
+  "136.113.243.137/32"
+]
+
 [zuviabot]
 ## About: https://redmarshdigital.co.uk/bot
 
