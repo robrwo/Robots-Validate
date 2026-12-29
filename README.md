@@ -51,6 +51,7 @@ Changes for version v0.6.4 (2026-12-29)
         - JobrouteBot
         - MapIndexBot
         - SitemappedBot
+        - SubspaceBot
         - TruthSignal
         - WayrungBot
         - ZepraBot

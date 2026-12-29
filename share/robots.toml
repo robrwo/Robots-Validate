@@ -9604,6 +9604,12 @@ agents="StackStratumBot"
 domain=".stackstratum.com"
 network="198.244.244.69"
 
+[subspacebot]
+## About: https://api.subspace.directory/privacy#subspacebot
+
+agents="SubspaceBot"
+domain=".subspace.directory"
+
 [surfingdogbot]
 ## About: https://network.surfingdog.ai/bot
 

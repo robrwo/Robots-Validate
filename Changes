@@ -9,6 +9,7 @@ Revision history for {{ $dist->name }}:
     - JobrouteBot
     - MapIndexBot
     - SitemappedBot
+    - SubspaceBot
     - TruthSignal
     - WayrungBot
     - ZepraBot
