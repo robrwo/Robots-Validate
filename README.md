@@ -41,7 +41,7 @@ Finally, the signature will be checked if there is one.
 
 # RECENT CHANGES
 
-Changes for version v0.6.4 (2026-12-29)
+Changes for version v0.6.4 (2026-12-31)
 
 - Enhancements
     - Added or updated the robot rules for the following:
@@ -49,6 +49,7 @@ Changes for version v0.6.4 (2026-12-29)
         - HaloBot
         - JobsGlitchBot
         - JobrouteBot
+        - KwizeBot
         - MapIndexBot
         - SitemappedBot
         - SubspaceBot

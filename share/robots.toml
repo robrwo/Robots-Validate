@@ -7420,6 +7420,12 @@ network=[
   "104.128.74.12",
 ]
 
+[kwizebot]
+## About: https://kwize.com/bot
+
+agents="KwizeBot"
+domain=".kwize.com"
+
 [kyprosabot]
 ## Date: 2026-12-07
 ## About: https://crawl.kyprosa.com/
