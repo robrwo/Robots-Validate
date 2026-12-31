@@ -51,6 +51,7 @@ Changes for version v0.6.4 (2026-12-31)
         - JobsGlitchBot
         - JobrouteBot
         - KwizeBot
+        - LocalindexBot
         - MapIndexBot
         - SitemappedBot
         - SledBot
