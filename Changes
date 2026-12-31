@@ -12,6 +12,7 @@ Revision history for {{ $dist->name }}:
     - MapIndexBot
     - SitemappedBot
     - SledBot
+    - slopsearch
     - SubspaceBot
     - TruthSignal
     - WayrungBot

@@ -9571,6 +9571,12 @@ network=[
   "2a01:4f8:212:61a::/64",
 ]
 
+[slopsearch]
+## About: https://search.sloppy.at/about
+
+agents="slopsearch"
+auth="search.sloppy.at"
+
 [socialcontext]
 ## About: https://socialcontext.ai/
 
