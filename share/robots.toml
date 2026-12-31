@@ -9683,6 +9683,12 @@ agents="StackStratumBot"
 domain=".stackstratum.com"
 network="198.244.244.69"
 
+[starankbot]
+## About: https://starank.org/robot
+
+agents="StarankBot"
+auth="starank.org"
+
 [subspacebot]
 ## About: https://api.subspace.directory/privacy#subspacebot
 
