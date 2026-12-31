@@ -31,6 +31,17 @@ network=[
   "213.175.93.181",
 ]
 
+[agentnativebot]
+## Date: 2026-12-31
+## About: https://crawler.agentnativeco.ai/
+## Network: AgentNativeBot
+
+agents="AgentNativeBot"
+network=[
+  "5.222.80.107/32",
+  "78.47.24.143/32"
+]
+
 [ahrefs]
 ## Date: 2026-11-25
 ## About: https://ahrefs.com/robot
