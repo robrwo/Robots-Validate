@@ -58,6 +58,7 @@ Changes for version v0.6.4 (2027-01-01)
         - slopsearch
         - StarankBot
         - SubspaceBot
+        - TickerzBot
         - TruthSignal
         - WayrungBot
         - ZepraBot

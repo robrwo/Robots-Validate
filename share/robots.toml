@@ -9788,6 +9788,12 @@ network=[
   "184.149.21.115",
 ]
 
+[tickerzbot]
+## About: https://tickerz.com/crawler
+
+agents="TickerzBot"
+auth="tickerz.com"
+
 [tphotobot]
 ## About: https://crawler.estidraft.com/bot
 

@@ -16,6 +16,7 @@ Revision history for {{ $dist->name }}:
     - slopsearch
     - StarankBot
     - SubspaceBot
+    - TickerzBot
     - TruthSignal
     - WayrungBot
     - ZepraBot
