@@ -8108,6 +8108,24 @@ network=[
 agents="PlytikBot"
 domain=".plytik.com"
 
+[poliasbot]
+## Date: 2027-01-01
+## About: https://polias.eu/bot
+## Network: https://polias.eu/bot/ips.json
+
+agents=[ "PoliasBot", "Polias-KI" ]
+auth="polias.eu"
+network=[
+  "94.130.206.143/32",
+  "176.9.51.167/32",
+  "176.9.51.168/32",
+  "176.9.51.171/32",
+  "2a01:4f8:13b:1db0::2/128",
+  "2a01:4f8:150:718f::2/128",
+  "2a01:4f8:150:7190::2/128",
+  "2a01:4f8:150:7191::2/128",
+]
+
 [postelix]
 ## Date: 2026-12-17
 ## About: https://www.postelix.com/bot

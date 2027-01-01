@@ -53,6 +53,7 @@ Changes for version v0.6.4 (2027-01-01)
         - KwizeBot
         - LocalindexBot
         - MapIndexBot
+        - PoliasBot and Polias-KI
         - SitemappedBot
         - SledBot
         - slopsearch
