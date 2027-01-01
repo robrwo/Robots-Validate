@@ -39,38 +39,6 @@ If a rule has a domain, then the IP address will be checked with DNS.
 Finally, the signature will be checked if there is one.
 (This is redundant but will be useful for cached signature-agents in the future.)
 
-# RECENT CHANGES
-
-Changes for version v0.6.4 (2027-01-01)
-
-- Enhancements
-    - Added or updated the robot rules for the following:
-        - AgentNativeBot
-        - askFinzBot
-        - HaloBot
-        - JobsGlitchBot
-        - JobrouteBot
-        - KwizeBot
-        - LocalindexBot
-        - MapIndexBot
-        - PoliasBot and Polias-KI
-        - SitemappedBot
-        - SledBot
-        - slopsearch
-        - StarankBot
-        - SubspaceBot
-        - TickerzBot
-        - TruthSignal
-        - WayrungBot
-        - ZepraBot
-        - ZuviaBot
-- Documentation
-    - Updated copyright year.
-
-See the `Changes` file for more details.
-
-Please see the UPGRADING section of the module documentation when upgrading to version v0.5.0 or later.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
