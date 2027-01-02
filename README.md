@@ -45,6 +45,7 @@ Changes for version v0.6.5 (2027-01-02)
 
 - Enhancements
     - Added or updated the robot rules for the following:
+        - IAS Crawler aand IAS Wombles
         - SentientBot
 
 See the `Changes` file for more details.
