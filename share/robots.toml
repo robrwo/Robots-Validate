@@ -7686,7 +7686,7 @@ agents="MeistackBot"
 domain=".meiwood.com"
 
 [metajob]
-## Date: 2026-09-04
+## Date: 2027-01-02
 ## About: https://www.metajob.de/the/crawler
 
 agents="MetaJobBot"
