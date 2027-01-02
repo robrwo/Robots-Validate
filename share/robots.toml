@@ -8866,6 +8866,12 @@ network=[
   "185.191.171.0/24",
 ]
 
+[sentientbot]
+## About: https://uk.sentientaisystemsinc.com/bot
+
+agents="SentientBot"
+domain=".sentientaisystemsinc.com"
+
 [seobility]
 ## Date: 2026-11-25
 ## About: https://www.seobility.net/en/bot/
